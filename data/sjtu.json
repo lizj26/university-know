@@ -1,21 +1,21 @@
 {
  "campus": "sjtu",
  "campus_name": "上交知道",
- "scraped_at": "2026-12-01T12:22:11+08:00",
- "site_last_sync": "2026-12-01T12:22:11+08:00",
+ "scraped_at": "2026-12-02T00:51:56+08:00",
+ "site_last_sync": "2026-12-02T00:51:56+08:00",
  "interval_minutes": null,
- "total_all": 459,
- "fetched": 459,
+ "total_all": 460,
+ "fetched": 460,
  "truncated": false,
  "import_source": "items-sjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-01T12:22:11+08:00",
-  "added": 24,
+  "at": "2026-12-02T00:51:56+08:00",
+  "added": 14,
   "updated": 0,
-  "items": 459,
+  "items": 460,
   "source": "items-sjtu.json",
-  "crawl_new": 24
+  "crawl_new": 14
  },
  "wechat_accounts": [
   "上交大皖招",
@@ -34,7 +34,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "name": "上海交大学生事务中心",
    "new": 0,
@@ -47,8 +47,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "name": "上海交大国际合作与交流处",
    "new": 1,
    "source_id": "sjtu_global",
@@ -60,8 +60,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "name": "上海交大研究生院",
    "new": 1,
    "source_id": "sjtu_gs",
@@ -73,10 +73,10 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "name": "上海交大新闻网·交大要闻",
-   "new": 9,
+   "new": 2,
    "source_id": "sjtu_jdyw",
    "status": "ok",
    "url": "https://news.sjtu.edu.cn/jdyw/"
@@ -86,12 +86,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-11-30T17:16:04+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "name": "上海交大教务处",
-   "new": 0,
+   "new": 1,
    "source_id": "sjtu_jwc",
-   "status": "no_recent",
+   "status": "ok",
    "url": "https://jwc.sjtu.edu.cn/"
   },
   "sjtu_tg": {
@@ -99,7 +99,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
    "last_new": "2026-11-25T17:23:52+08:00",
    "name": "上海交通大学通知公告",
    "new": 0,
@@ -112,12 +112,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
    "last_new": "2026-12-01T12:21:45+08:00",
    "name": "上海交大新闻网·综合新闻",
-   "new": 4,
+   "new": 0,
    "source_id": "sjtu_zhxw",
-   "status": "ok",
+   "status": "no_recent",
    "url": "https://news.sjtu.edu.cn/zhxw/"
   },
   "sjtu_zsb": {
@@ -125,8 +125,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "name": "上海交大本科招生",
    "new": 9,
    "source_id": "sjtu_zsb",
@@ -140,8 +140,8 @@
    "count": 30,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -153,8 +153,8 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -163,11 +163,11 @@
    "key": "wx:上海交通大学教务处",
    "name": "上海交通大学教务处",
    "source_group": "wechat",
-   "count": 6,
+   "count": 5,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -179,8 +179,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -192,8 +192,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -205,8 +205,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -218,8 +218,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -231,8 +231,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -244,15 +244,15 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-sjtu.json 导入：新增 24 条 / 更新 0 条 / 现有 459 条"
+  "由 items-sjtu.json 导入：新增 14 条 / 更新 0 条 / 现有 460 条"
  ],
  "items": [
   {
@@ -303,6 +303,23 @@
    "dt": {
     "tx": "2026年11月18日下午，上海交通大学安泰经济与管理学院“老同志讲中国故事、交大故事”专题党课活动在徐汇校区包兆龙图书馆A403举行。活动邀请学院院长特别顾问田新民老师进行专题授课。学院党委副书记李厚锐、学生工作与职业发展办公室主任王璐怡、学生党建指导老师解伟荣、学院各学生党支部学生代表及心理学院学生代表出席活动。 田新民以求学时的老照片引入，回顾了在交大求学任教近40年的人生历程，表示自己是学院学校发展建设的受益者，也是参与者和见证者。他向大家介绍了“阳光育人”计划的发展和成果，自2007年发起以来，“阳光育人”计划已开展十九期，帮扶众多少数民族学生成长成才，又以实际行动反哺学校和社会。从事校友工作以来，他推动深化校友服务，筹募资金助力交大发展，希望大家积极关注学院学校发展建设，贡献自己的力量。 面对当下人工智能浪潮带来的冲击，田新民结合实际案例故事及毕业生数据讲述人工智能给教育行业和职业发展带来的变化与未来发展趋势，引导同学们深刻思考当今时代需要什么样的人才，表示全球岗位正在发生深刻变革，同学们要主动迎接挑战，学习和使用AI工具，培养系统化的创新思维，锻炼提升理解问题任务-整合资源信息-产出结果并对其负责的能力意识，保…",
     "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.sjtu.edu.cn/jdyw/20261201/228153.html",
+   "t": "上海交通大学系统生物医学研究院成立20周年高质量发展大会召开",
+   "s": "上海交大新闻网·交大要闻",
+   "si": "sjtu_jdyw",
+   "d": "2026-11-30T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/jdyw/20261201/228153.html",
+   "c": "院系资讯",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "2026年11月29日，上海交通大学系统生物医学研究院成立20周年高质量发展大会在闵行校区系统生物楼一楼报告厅举行。今年，恰逢学校百卅华诞，研究院迎来成立二十周年。大会回顾了研究院自2006年成立以来的奋斗历程，并围绕下一个二十年的高质量发展共谋新篇。 四大慢病国家科技重大专项技术总师、上海交通大学医学院附属瑞金医院终身教授、系统生物医学研究院创始院长陈竺院士，上海交通大学校长丁奎岭院士，中国科学院分子植物科学卓越创新中心林鸿宣院士，同济大学心脏病全国重点实验室主任、东方医院心脏内科主任陈义汉院士，省部共建非人灵长类生物医学国家重点实验室主任、昆明理工大学灵长类转化医学研究院院长季维智院士，上海交通大学医学院基础医学院院长李劲松院士，国家卫生健康委员会医药卫生科技发展研究中心党委书记、主任顾金辉，上海市教育委员会主任朱新远，上海市科学技术委员会副主任江舸，国家卫生健康委员会科技教育司项目二处处长徐鹏辉，上海市科学技术委员会生命科学技术处处长胡光晶，上海交通大学副校长张兆国，党委常委、宣传部部长于朝阳，医学院附属精神卫生中心党委书记肖俊杰，附属瑞金医院副院长赵维莅，附属新华医院副院长郑忠民以及学校机关部处和兄弟院系负责同志、合…",
+    "og": "上海交大新闻网·交大要闻",
     "sg": "official"
    }
   },
@@ -461,6 +478,27 @@
    "dt": {
     "tx": "根据《上海市教育委员会关于开展 2026年上海高校本科教育教学改革项目立项建设工作的通知》精神及学校工作部署，学校组织开展了2026年上海市高校本科教育教学改革项目的推荐申报工作。 经所在单位推荐 及专家评审 ，确定我校拟推荐申报 2026年上海市高校本科教育教学改革项目18项，名单详见附件。本公示有效期为自公示之日起至2026年12月 2 日。凡对名单中各项目推荐资格有异议者，请实名与教务处联系。 联系 人 ： 沈悦青，电话： 34206415-24，邮箱：syqcat114@sjtu.edu.cn； 胡含佳，电话： 34206415-21，邮箱：hjhu@sjtu.edu.cn。 上海交通大学 教务处 2026年11月30日 附件： 2026年上海市高校本科教育教学改革项目拟推荐申报名单 序号 项目名称 负责人 1 元知识、元认知、元能力：面向未来的本科专业建设研究 胡永祥 2 “博医”教学智能体2.0：器官系统整合AI资源库建设与应用实践 邵莉 3 浚源固本、应变求新、融通致远： 计算机全栈创新拔尖人才培养的探索与实践 吴帆 4 人工智能赋能集成电路拔尖人才培养 改革与实践 诸葛群碧 5 AI+临床思维能力训练与评价的…",
     "og": "上海交大教务处",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://jwc.sjtu.edu.cn/info/1222/130021.htm",
+   "t": "上海市2026年下半年全国大学英语四、六级考试考生须知",
+   "s": "上海交大教务处",
+   "si": "sjtu_jwc",
+   "d": "2026-11-30T09:00:00+08:00",
+   "u": "https://jwc.sjtu.edu.cn/info/1222/130021.htm",
+   "c": "学业教务",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "上海市2026年下半年全国大学英语四、六级考试（CET）将于12月12日举行。为确保考生能够顺利参加考试，上海市教育考试院提醒考生注意以下事项： 1.12月1日-12月4日每日8:00-17:00, 12月7日8:00-12月12日17:00考生可自行登录全国大学英语四、六级考试报名网站（网址：https://cet-bm.neea.edu.cn/）首页，通过“快速打印准考证”，完成笔试科目准考证的下载、打印。 2.考生应按照准考证或学校规定的报到时间提前到达入场等候区域，预留足够时间配合考点工作人员进行入场核验。 3.在身份核验环节,考生须出示纸质版准考证和报考时所使用的有效身份证件原件（与准考证上所示证件类型一致），任何电子证件均不能作为入场的有效身份证件使用。身份证丢失或正在办理中的考生，必须携带临时身份证或由公安机关开具带照片的临时身份证明入场。证件不齐备者不得进入考场。准考证正、反两面在使用期间不得涂改或书写。 4.四级考试9:00开考，六级考试15:00开考。开考后，禁止考生入场。除有特殊原因，在考试全过程中，考生不得中途退场。 5.英语四级和英语六级考试的听力部分通过“长三角之声”FM（调频）89.9兆赫、AM…",
+    "og": "上海交大教务处",
+    "ev": [
+     "2026-12-04T08:00:00+08:00",
+     "2026-12-04T17:00:00+08:00"
+    ],
     "sg": "official"
    }
   },
@@ -7884,23 +7922,6 @@
    }
   },
   {
-   "i": "https://mp.weixin.qq.com/s/iKjcfJsfzAEThY7cYEe1hg",
-   "t": "教务处召开2026年暑期务虚会",
-   "s": "上海交通大学教务处",
-   "si": null,
-   "d": "2026-09-02T21:48:21+08:00",
-   "u": "https://mp.weixin.qq.com/s/iKjcfJsfzAEThY7cYEe1hg",
-   "c": "学业教务",
-   "g": "information",
-   "en": "",
-   "ens": "",
-   "dt": {
-    "sg": "wechat",
-    "og": "上海交通大学教务处",
-    "ab": ""
-   }
-  },
-  {
    "i": "https://news.sjtu.edu.cn/jdyw/20261120/227795.html",
    "t": "中国航天科工集团来校举办校园招聘宣讲会 11月16日下午，中国航天科工集团校园招聘宣讲会在上海交通大学闵行校区学生中心D200多功能厅举行。中国航天科工集团有限公司党组副书记、董事金炜，上海交通大学校党委副书记赵昕出席活动。中国航天科工集团相关部门领导及技术专家，学校相关部门负责人和师生代表参加活动。赵昕代表学校致欢迎辞，对中国航天科工集团一行的到来表示欢迎。他指出，上海交通大学与中国航天科工集团…",
    "s": "上海交大新闻网·交大要闻",
@@ -8162,42 +8183,42 @@
    "name": "上海交大新闻网·综合新闻",
    "source_group": "official",
    "count": 173,
-   "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "status": "no_recent",
+   "last_checked": "2026-12-02T00:51:30+08:00",
    "last_new": "2026-12-01T12:21:45+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/zhxw/",
    "source_id": "sjtu_zhxw",
    "kind": "list",
-   "new": 4
+   "new": 0
   },
   {
    "key": "sjtu_jdyw",
    "name": "上海交大新闻网·交大要闻",
    "source_group": "official",
-   "count": 137,
+   "count": 138,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/jdyw/",
    "source_id": "sjtu_jdyw",
    "kind": "list",
-   "new": 9
+   "new": 2
   },
   {
    "key": "sjtu_jwc",
    "name": "上海交大教务处",
    "source_group": "official",
-   "count": 43,
-   "status": "no_recent",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-11-30T17:16:04+08:00",
+   "count": 44,
+   "status": "ok",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.sjtu.edu.cn/",
    "source_id": "sjtu_jwc",
    "kind": "list",
-   "new": 0
+   "new": 1
   },
   {
    "key": "src:上海交通大学非学历教育",
@@ -8211,7 +8232,7 @@
    "source_group": "official",
    "count": 29,
    "status": "no_recent",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
    "last_new": "2026-11-25T17:23:52+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://www.sjtu.edu.cn/tg/",
@@ -8225,7 +8246,7 @@
    "source_group": "official",
    "count": 16,
    "status": "no_recent",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://affairs.sjtu.edu.cn/",
@@ -8239,8 +8260,8 @@
    "source_group": "official",
    "count": 9,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://global.sjtu.edu.cn/announcement",
    "source_id": "sjtu_global",
@@ -8248,24 +8269,24 @@
    "new": 1
   },
   {
-   "key": "src:上海交通大学教务处",
-   "name": "上海交通大学教务处",
-   "source_group": "wechat",
-   "count": 6
-  },
-  {
    "key": "sjtu_gs",
    "name": "上海交大研究生院",
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.sjtu.edu.cn/announcement/work",
    "source_id": "sjtu_gs",
    "kind": "list",
    "new": 1
+  },
+  {
+   "key": "src:上海交通大学教务处",
+   "name": "上海交通大学教务处",
+   "source_group": "wechat",
+   "count": 5
   },
   {
    "key": "src:交大思享+",
@@ -8285,8 +8306,8 @@
    "source_group": "official",
    "count": 1,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:30+08:00",
+   "last_new": "2026-12-02T00:51:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://admissions.sjtu.edu.cn/",
    "source_id": "sjtu_zsb",
@@ -8328,18 +8349,18 @@
   {
    "id": "wechat",
    "sources": 9,
-   "count": 46
+   "count": 45
   },
   {
    "id": "official",
    "sources": 8,
-   "count": 413
+   "count": 415
   }
  ],
  "category_totals": [
   {
    "name": "院系资讯",
-   "count": 100
+   "count": 101
   },
   {
    "name": "讲座活动",
@@ -8389,7 +8410,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 295
+   "count": 296
   },
   {
    "intent_group": "activity",

@@ -1,21 +1,21 @@
 {
  "campus": "zju",
  "campus_name": "浙大知道",
- "scraped_at": "2026-12-01T12:22:58+08:00",
- "site_last_sync": "2026-12-01T12:22:58+08:00",
+ "scraped_at": "2026-12-02T00:52:36+08:00",
+ "site_last_sync": "2026-12-02T00:52:36+08:00",
  "interval_minutes": null,
- "total_all": 171,
- "fetched": 171,
+ "total_all": 172,
+ "fetched": 172,
  "truncated": false,
  "import_source": "items-zju.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-01T12:22:58+08:00",
-  "added": 9,
+  "at": "2026-12-02T00:52:36+08:00",
+  "added": 10,
   "updated": 0,
-  "items": 171,
+  "items": 172,
   "source": "items-zju.json",
-  "crawl_new": 9
+  "crawl_new": 10
  },
  "wechat_accounts": [
   "浙大体育与艺术",
@@ -28,8 +28,8 @@
    "first_seen": "2026-10-11T19:00:15+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "name": "浙江大学研究生院",
    "new": 2,
    "source_id": "zju_grs",
@@ -41,12 +41,12 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-11-30T17:16:04+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "name": "浙江大学图书馆",
-   "new": 0,
+   "new": 1,
    "source_id": "zju_lib",
-   "status": "no_recent",
+   "status": "ok",
    "url": "https://libweb.zju.edu.cn/"
   },
   "zju_news": {
@@ -54,7 +54,7 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
    "last_new": "2026-11-30T22:38:20+08:00",
    "name": "浙江大学求是新闻网",
    "new": 0,
@@ -67,8 +67,8 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "name": "浙大求是新闻网·科学头条",
    "new": 6,
    "source_id": "zju_news_kxtt",
@@ -80,7 +80,7 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
    "last_new": "2026-11-30T17:16:04+08:00",
    "name": "浙大求是新闻网·要闻",
    "new": 0,
@@ -89,12 +89,12 @@
    "url": "http://www.news.zju.edu.cn/24344/list.htm"
   },
   "zju_zdzsc": {
-   "count": 2,
+   "count": 3,
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "name": "浙江大学本科招生",
    "new": 1,
    "source_id": "zju_zdzsc",
@@ -108,8 +108,8 @@
    "count": 35,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -121,8 +121,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -134,17 +134,34 @@
    "count": 2,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-01T12:23:34+08:00",
-   "first_seen": "2026-12-01T12:23:34+08:00",
+   "last_checked": "2026-12-02T00:53:10+08:00",
+   "first_seen": "2026-12-02T00:53:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-zju.json 导入：新增 9 条 / 更新 0 条 / 现有 171 条"
+  "由 items-zju.json 导入：新增 10 条 / 更新 0 条 / 现有 172 条"
  ],
  "items": [
+  {
+   "i": "https://libweb.zju.edu.cn/2026/1201/c53489a3233110/page.htm",
+   "t": "纯音时间第77期 | 约翰·施特劳斯《维也纳森林的故事》",
+   "s": "浙江大学图书馆",
+   "si": "zju_lib",
+   "d": "2026-12-01T09:00:00+08:00",
+   "u": "https://libweb.zju.edu.cn/2026/1201/c53489a3233110/page.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "当三拍子的节拍轻轻落下，空气里的线条好像开始旋转。本期纯音时间，我们把 唱针 交给一张施特劳斯作品集，聆听《维也纳森林的故事》专辑，在8首作品里，走进圆舞曲这片属于奥地利的音乐风景。 圆舞曲，是古典音乐里最容易被误会、也最容易被低估的一种体裁。它生在舞厅，不为音乐厅而作，最初只是一段可以让人成双成对旋转起来的三拍子。十八世纪末，它从德奥乡间的民间舞步走进城市舞厅，到十九世纪，维也纳把它做成了一件极讲究的事：不再是一支曲子跳到底，而是由若干段性格各异的小圆舞曲连缀成形，前面加引子，后面收尾声，规模越写越大，最终从舞池走上音乐会的舞台。 把圆舞曲推到顶端的是施特劳斯父子。老约翰・施特劳斯（1804—1859）是维也纳圆舞曲的奠基者，也是 《拉德茨基进行曲》 的作者；小约翰・施特劳斯（1825—1899）接过父亲的乐队与事业，把圆舞曲写成了维也纳的城市名片，留下了《蓝色多瑙河》《皇帝圆舞曲》，还写下轻歌剧 《蝙蝠》 。“圆舞曲之王”这个称呼，归于儿子。 这张唱片由费伦茨・弗里恰伊（Ferenc Fricsay）指挥柏林广播交响乐团。他留下的录音不多，处理施特劳斯却格外干净，节奏清楚，力度干脆，声部交代明白，华丽而不甜腻，热闹仍有骨…",
+    "og": "浙江大学图书馆",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://mp.weixin.qq.com/s?__biz=MjM5NDgxNTQwNQ==&mid=2651033775&idx=1&sn=be72001e084cc01186ce824659ecb28a&chksm=bd753c6d8a02b57b93137e17e69839a659bc98d66a7bb95dd00dc8e0257496d58777b9661b6a",
    "t": "官宣！浙大又一新中心成立",
@@ -3092,7 +3109,7 @@
    "source_group": "official",
    "count": 86,
    "status": "no_recent",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
    "last_new": "2026-11-30T22:38:20+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/",
@@ -3110,15 +3127,15 @@
    "key": "zju_lib",
    "name": "浙江大学图书馆",
    "source_group": "official",
-   "count": 21,
-   "status": "no_recent",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-11-30T17:16:04+08:00",
+   "count": 22,
+   "status": "ok",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://libweb.zju.edu.cn/",
    "source_id": "zju_lib",
    "kind": "list",
-   "new": 0
+   "new": 1
   },
   {
    "key": "zju_news_yw",
@@ -3126,7 +3143,7 @@
    "source_group": "official",
    "count": 9,
    "status": "no_recent",
-   "last_checked": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
    "last_new": "2026-11-30T17:16:04+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/24344/list.htm",
@@ -3140,8 +3157,8 @@
    "source_group": "official",
    "count": 9,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "first_seen": "2026-10-11T19:00:15+08:00",
    "url": "http://www.grs.zju.edu.cn/",
    "source_id": "zju_grs",
@@ -3154,8 +3171,8 @@
    "source_group": "official",
    "count": 6,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/kxtt/list.htm",
    "source_id": "zju_news_kxtt",
@@ -3174,8 +3191,8 @@
    "source_group": "official",
    "count": 2,
    "status": "ok",
-   "last_checked": "2026-12-01T12:21:45+08:00",
-   "last_new": "2026-12-01T12:21:45+08:00",
+   "last_checked": "2026-12-02T00:51:29+08:00",
+   "last_new": "2026-12-02T00:51:29+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://zdzsc.zju.edu.cn/",
    "source_id": "zju_zdzsc",
@@ -3198,13 +3215,13 @@
   {
    "id": "official",
    "sources": 6,
-   "count": 133
+   "count": 134
   }
  ],
  "category_totals": [
   {
    "name": "校园动态",
-   "count": 59
+   "count": 60
   },
   {
    "name": "院系资讯",
@@ -3250,7 +3267,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 133
+   "count": 134
   },
   {
    "intent_group": "activity",
