@@ -1,21 +1,21 @@
 {
  "campus": "zju",
  "campus_name": "浙大知道",
- "scraped_at": "2026-12-03T06:16:04+08:00",
- "site_last_sync": "2026-12-03T06:16:04+08:00",
+ "scraped_at": "2026-12-03T11:15:22+08:00",
+ "site_last_sync": "2026-12-03T11:15:22+08:00",
  "interval_minutes": null,
- "total_all": 176,
- "fetched": 176,
+ "total_all": 179,
+ "fetched": 179,
  "truncated": false,
  "import_source": "items-zju.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-03T06:16:04+08:00",
-  "added": 9,
+  "at": "2026-12-03T11:15:22+08:00",
+  "added": 13,
   "updated": 0,
-  "items": 176,
+  "items": 179,
   "source": "items-zju.json",
-  "crawl_new": 9
+  "crawl_new": 13
  },
  "wechat_accounts": [
   "浙大体育与艺术",
@@ -28,10 +28,10 @@
    "first_seen": "2026-10-11T19:00:15+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "name": "浙江大学研究生院",
-   "new": 2,
+   "new": 3,
    "source_id": "zju_grs",
    "status": "ok",
    "url": "http://www.grs.zju.edu.cn/"
@@ -41,7 +41,7 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
    "last_new": "2026-12-02T00:51:29+08:00",
    "name": "浙江大学图书馆",
    "new": 0,
@@ -54,12 +54,12 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-02T20:08:02+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "name": "浙江大学求是新闻网",
-   "new": 0,
+   "new": 3,
    "source_id": "zju_news",
-   "status": "no_recent",
+   "status": "ok",
    "url": "http://www.news.zju.edu.cn/"
   },
   "zju_news_kxtt": {
@@ -67,8 +67,8 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "name": "浙大求是新闻网·科学头条",
    "new": 6,
    "source_id": "zju_news_kxtt",
@@ -80,7 +80,7 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
    "last_new": "2026-12-02T20:08:02+08:00",
    "name": "浙大求是新闻网·要闻",
    "new": 0,
@@ -93,8 +93,8 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "name": "浙江大学本科招生",
    "new": 1,
    "source_id": "zju_zdzsc",
@@ -105,11 +105,11 @@
    "key": "wx:浙江大学",
    "name": "浙江大学",
    "source_group": "wechat",
-   "count": 36,
+   "count": 35,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-03T06:16:40+08:00",
-   "first_seen": "2026-12-03T06:16:40+08:00",
+   "last_checked": "2026-12-03T11:15:56+08:00",
+   "first_seen": "2026-12-03T11:15:56+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -121,8 +121,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-03T06:16:40+08:00",
-   "first_seen": "2026-12-03T06:16:40+08:00",
+   "last_checked": "2026-12-03T11:15:56+08:00",
+   "first_seen": "2026-12-03T11:15:56+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -134,17 +134,34 @@
    "count": 2,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-03T06:16:40+08:00",
-   "first_seen": "2026-12-03T06:16:40+08:00",
+   "last_checked": "2026-12-03T11:15:56+08:00",
+   "first_seen": "2026-12-03T11:15:56+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-zju.json 导入：新增 9 条 / 更新 0 条 / 现有 176 条"
+  "由 items-zju.json 导入：新增 13 条 / 更新 0 条 / 现有 179 条"
  ],
  "items": [
+  {
+   "i": "http://www.grs.zju.edu.cn/2026/1203/c62964a3234027/page.htm",
+   "t": "浙江大学第十六期“求是导师学校” 顺利举办",
+   "s": "浙江大学研究生院",
+   "si": "zju_grs",
+   "d": "2026-12-03T09:00:00+08:00",
+   "u": "http://www.grs.zju.edu.cn/2026/1203/c62964a3234027/page.htm",
+   "c": "校园服务",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "2026 年 12 月 2 日，浙江大学第十六期“求是导师学校”在紫金港校区主图书馆报告厅举行，校内新任研究生导师及省内兄弟高校研究生导师代表共计 500 余人参加。浙江大学副校长夏群科出席并致辞。本期“求是导师学校”由研究生院院长居冰峰主持。 夏群科指出，研究生教育是国家战略人才力量的重要源头，肩负着高层次人才培养、原始创新和科技攻关的关键使命。面对新一轮科技革命和人工智能加速演进的新形势，导师需胸怀“国之大者”，把个人学术追求与国家战略需求紧密结合；坚持立德树人，严守师德师风与学术诚信底线，把“以生为本”贯穿培养全过程；主动识变求变，坚守求是创新精神内核，以更高站位、更强能力投入育人实践，为学校建设世界一流大学提供坚实的人才与学术支撑。 浙江大学求是特聘教授、人工智能学院教授肖俊作题为《人工智能时代的机遇与挑战： AI 赋能教育创新与学科发展》的报告。他指出，人工智能正深刻改变知识的生产方式，正在重塑教育的目标体系、教学模式和学科发展的范式。面对时代之问，他提出以人工智能教育大模型与教师智能备课平台构建“师 - 机 - 生”三元教学结构，以科研智能体贯通科研全流程、推动科研范式从辅助研究走向自主发现。他强调，教育者应主动…",
+    "og": "浙江大学研究生院",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://mp.weixin.qq.com/s?__biz=MjM5NDgxNTQwNQ==&mid=2651033864&idx=1&sn=add8b8a1453b13d82aa7d6bb3f44b90c&chksm=bd753dca8a02b4dc19c2e142884bbefa628661c3e0e4d4308be735dc6b46d29e000d9d3e9989",
    "t": "祝贺！这位浙大医学人获奖！",
@@ -160,6 +177,23 @@
     "sg": "wechat",
     "og": "浙江大学",
     "ab": "强国担当"
+   }
+  },
+  {
+   "i": "http://www.news.zju.edu.cn/2026/1203/c774a3233906/page.htm",
+   "t": "凭风瞰玉泉 层林染秋深",
+   "s": "浙江大学求是新闻网",
+   "si": "zju_news",
+   "d": "2026-12-02T09:00:00+08:00",
+   "u": "http://www.news.zju.edu.cn/2026/1203/c774a3233906/page.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "凭风瞰玉泉 层林染秋深 浙大视频 当前位置： 首页 浙大视频 凭风瞰玉泉 层林染秋深 发布时间：2026-12-02 来源：浙江大学融媒体中心 作者： 浏览： 10 凭风瞰玉泉 层林染秋深|晨光漫过老和山，把满园金黄与少年时光，一同收进求是园的画卷里。 视频制作:浙江大学融媒体中心拍客联盟成员 小满 图说浙大 更多>> [浙江大学融媒体中心] 浙江大学首届“羽超”开幕 热门新闻榜",
+    "og": "浙江大学求是新闻网",
+    "sg": "official"
    }
   },
   {
@@ -385,6 +419,40 @@
     "sg": "wechat",
     "og": "浙江大学",
     "ab": "强国担当"
+   }
+  },
+  {
+   "i": "http://www.news.zju.edu.cn/2026/1203/c774a3233907/page.htm",
+   "t": "飞览之江 秋漫钟楼",
+   "s": "浙江大学求是新闻网",
+   "si": "zju_news",
+   "d": "2026-11-26T09:00:00+08:00",
+   "u": "http://www.news.zju.edu.cn/2026/1203/c774a3233907/page.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "飞览之江 秋漫钟楼 浙大视频 当前位置： 首页 浙大视频 飞览之江 秋漫钟楼 发布时间：2026-11-25 来源：浙江大学融媒体中心 作者： 浏览： 10 凭风瞰之江 层林赴秋约|江风穿过红砖钟楼，把时光与秋意一同收进画卷里。 视频来源:浙江大学融媒体中心拍客联盟成员 张力 图说浙大 更多>> [浙江大学融媒体中心] 浙江大学首届“羽超”开幕 热门新闻榜",
+    "og": "浙江大学求是新闻网",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "http://www.news.zju.edu.cn/2026/1203/c774a3233905/page.htm",
+   "t": "夕照紫金 秋染求是",
+   "s": "浙江大学求是新闻网",
+   "si": "zju_news",
+   "d": "2026-11-26T09:00:00+08:00",
+   "u": "http://www.news.zju.edu.cn/2026/1203/c774a3233905/page.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "夕照紫金 秋染求是 浙大视频 当前位置： 首页 浙大视频 夕照紫金 秋染求是 发布时间：2026-11-26 来源：浙江大学融媒体中心 作者： 浏览： 11 夕阳西下，浙大紫金港秋色渐入佳境。 视频制作:浙江大学融媒体中心拍客联盟成员 小满 图说浙大 更多>> [浙江大学融媒体中心] 浙江大学首届“羽超”开幕 热门新闻榜",
+    "og": "浙江大学求是新闻网",
+    "sg": "official"
    }
   },
   {
@@ -3057,23 +3125,6 @@
    }
   },
   {
-   "i": "https://mp.weixin.qq.com/s?__biz=MjM5NDgxNTQwNQ==&mid=2651027469&idx=1&sn=0c01b49dd76340dc6cebfaeb1a46fdcd&chksm=bd75d4cf8a025dd94d2cdb1ce7ca6cb834bd00a20d3e137a7bbdaca9472967a1e3a89a5af6dd",
-   "t": "“中华第一舰”退役，走近它背后的总设计师",
-   "s": "浙江大学",
-   "si": null,
-   "d": "2026-09-04T09:27:44+08:00",
-   "u": "https://mp.weixin.qq.com/s?__biz=MjM5NDgxNTQwNQ==&mid=2651027469&idx=1&sn=0c01b49dd76340dc6cebfaeb1a46fdcd&chksm=bd75d4cf8a025dd94d2cdb1ce7ca6cb834bd00a20d3e137a7bbdaca9472967a1e3a89a5af6dd",
-   "c": "校园动态",
-   "g": "information",
-   "en": "",
-   "ens": "",
-   "dt": {
-    "sg": "wechat",
-    "og": "浙江大学",
-    "ab": "强国担当"
-   }
-  },
-  {
    "i": "http://www.grs.zju.edu.cn/2026/0703/c62964a3184800/page.htm",
    "t": "20 26-07 浙江大学召开交叉拔尖创新人才培养工作会议 2026年7月2日，浙江大学交叉拔尖创新人才培养工作在紫金港校区海纳苑举行。本次会议由研究生院院长居冰峰召集，研究生培养处处长李飞主持。会议全面回顾了学校交叉拔尖创新人才培养工作的探索与实践，并对“重点学科...",
    "s": "浙江大学研究生院",
@@ -3175,21 +3226,21 @@
    "key": "zju_news",
    "name": "浙江大学求是新闻网",
    "source_group": "official",
-   "count": 89,
-   "status": "no_recent",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-02T20:08:02+08:00",
+   "count": 92,
+   "status": "ok",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/",
    "source_id": "zju_news",
    "kind": "list",
-   "new": 0
+   "new": 3
   },
   {
    "key": "src:浙江大学",
    "name": "浙江大学",
    "source_group": "wechat",
-   "count": 36
+   "count": 35
   },
   {
    "key": "zju_lib",
@@ -3197,7 +3248,7 @@
    "source_group": "official",
    "count": 22,
    "status": "no_recent",
-   "last_checked": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
    "last_new": "2026-12-02T00:51:29+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://libweb.zju.edu.cn/",
@@ -3206,12 +3257,26 @@
    "new": 0
   },
   {
+   "key": "zju_grs",
+   "name": "浙江大学研究生院",
+   "source_group": "official",
+   "count": 10,
+   "status": "ok",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
+   "first_seen": "2026-10-11T19:00:15+08:00",
+   "url": "http://www.grs.zju.edu.cn/",
+   "source_id": "zju_grs",
+   "kind": "list",
+   "new": 3
+  },
+  {
    "key": "zju_news_yw",
    "name": "浙大求是新闻网·要闻",
    "source_group": "official",
    "count": 9,
    "status": "no_recent",
-   "last_checked": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
    "last_new": "2026-12-02T20:08:02+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/24344/list.htm",
@@ -3220,27 +3285,13 @@
    "new": 0
   },
   {
-   "key": "zju_grs",
-   "name": "浙江大学研究生院",
-   "source_group": "official",
-   "count": 9,
-   "status": "ok",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-03T06:14:59+08:00",
-   "first_seen": "2026-10-11T19:00:15+08:00",
-   "url": "http://www.grs.zju.edu.cn/",
-   "source_id": "zju_grs",
-   "kind": "list",
-   "new": 2
-  },
-  {
    "key": "zju_news_kxtt",
    "name": "浙大求是新闻网·科学头条",
    "source_group": "official",
    "count": 6,
    "status": "ok",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/kxtt/list.htm",
    "source_id": "zju_news_kxtt",
@@ -3259,8 +3310,8 @@
    "source_group": "official",
    "count": 2,
    "status": "ok",
-   "last_checked": "2026-12-03T06:14:59+08:00",
-   "last_new": "2026-12-03T06:14:59+08:00",
+   "last_checked": "2026-12-03T11:14:01+08:00",
+   "last_new": "2026-12-03T11:14:01+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://zdzsc.zju.edu.cn/",
    "source_id": "zju_zdzsc",
@@ -3278,18 +3329,18 @@
   {
    "id": "wechat",
    "sources": 3,
-   "count": 39
+   "count": 38
   },
   {
    "id": "official",
    "sources": 6,
-   "count": 137
+   "count": 141
   }
  ],
  "category_totals": [
   {
    "name": "校园动态",
-   "count": 61
+   "count": 63
   },
   {
    "name": "院系资讯",
@@ -3309,7 +3360,7 @@
   },
   {
    "name": "校园服务",
-   "count": 6
+   "count": 7
   },
   {
    "name": "学习成长",
@@ -3335,7 +3386,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 138
+   "count": 141
   },
   {
    "intent_group": "activity",
