@@ -1,21 +1,21 @@
 {
  "campus": "zju",
  "campus_name": "浙大知道",
- "scraped_at": "2026-12-04T00:13:53+08:00",
- "site_last_sync": "2026-12-04T00:13:53+08:00",
+ "scraped_at": "2026-12-04T09:37:49+08:00",
+ "site_last_sync": "2026-12-04T09:37:49+08:00",
  "interval_minutes": null,
- "total_all": 179,
- "fetched": 179,
+ "total_all": 180,
+ "fetched": 180,
  "truncated": false,
  "import_source": "items-zju.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-04T00:13:53+08:00",
-  "added": 9,
+  "at": "2026-12-04T09:37:49+08:00",
+  "added": 10,
   "updated": 0,
-  "items": 179,
+  "items": 180,
   "source": "items-zju.json",
-  "crawl_new": 9
+  "crawl_new": 10
  },
  "wechat_accounts": [
   "浙大体育与艺术",
@@ -28,8 +28,8 @@
    "first_seen": "2026-10-11T19:00:15+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "name": "浙江大学研究生院",
    "new": 2,
    "source_id": "zju_grs",
@@ -41,7 +41,7 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
    "last_new": "2026-12-02T00:51:29+08:00",
    "name": "浙江大学图书馆",
    "new": 0,
@@ -54,12 +54,12 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-03T11:14:01+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "name": "浙江大学求是新闻网",
-   "new": 0,
+   "new": 1,
    "source_id": "zju_news",
-   "status": "no_recent",
+   "status": "ok",
    "url": "http://www.news.zju.edu.cn/"
   },
   "zju_news_kxtt": {
@@ -67,8 +67,8 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "name": "浙大求是新闻网·科学头条",
    "new": 6,
    "source_id": "zju_news_kxtt",
@@ -80,7 +80,7 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
    "last_new": "2026-12-02T20:08:02+08:00",
    "name": "浙大求是新闻网·要闻",
    "new": 0,
@@ -93,8 +93,8 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "name": "浙江大学本科招生",
    "new": 1,
    "source_id": "zju_zdzsc",
@@ -108,8 +108,8 @@
    "count": 35,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-04T00:14:28+08:00",
-   "first_seen": "2026-12-04T00:14:28+08:00",
+   "last_checked": "2026-12-04T09:38:30+08:00",
+   "first_seen": "2026-12-04T09:38:30+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -121,8 +121,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-04T00:14:28+08:00",
-   "first_seen": "2026-12-04T00:14:28+08:00",
+   "last_checked": "2026-12-04T09:38:30+08:00",
+   "first_seen": "2026-12-04T09:38:30+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -134,15 +134,15 @@
    "count": 2,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-04T00:14:28+08:00",
-   "first_seen": "2026-12-04T00:14:28+08:00",
+   "last_checked": "2026-12-04T09:38:30+08:00",
+   "first_seen": "2026-12-04T09:38:30+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-zju.json 导入：新增 9 条 / 更新 0 条 / 现有 179 条"
+  "由 items-zju.json 导入：新增 10 条 / 更新 0 条 / 现有 180 条"
  ],
  "items": [
   {
@@ -192,6 +192,23 @@
    "ens": "",
    "dt": {
     "tx": "凭风瞰玉泉 层林染秋深 浙大视频 当前位置： 首页 浙大视频 凭风瞰玉泉 层林染秋深 发布时间：2026-12-02 来源：浙江大学融媒体中心 作者： 浏览： 10 凭风瞰玉泉 层林染秋深|晨光漫过老和山，把满园金黄与少年时光，一同收进求是园的画卷里。 视频制作:浙江大学融媒体中心拍客联盟成员 小满 图说浙大 更多>> [浙江大学融媒体中心] 浙江大学首届“羽超”开幕 热门新闻榜",
+    "og": "浙江大学求是新闻网",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "http://www.news.zju.edu.cn/2026/1203/c24345a3234127/page.htm",
+   "t": "“丹青共曜——‘中国历代绘画大系’摩洛哥交流推广活动”在摩洛哥举行",
+   "s": "浙江大学求是新闻网",
+   "si": "zju_news",
+   "d": "2026-12-02T09:00:00+08:00",
+   "u": "http://www.news.zju.edu.cn/2026/1203/c24345a3234127/page.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "当地时间2026年11月25日上午，“丹青共曜——‘中国历代绘画大系’摩洛哥交流推广活动”在摩洛哥卡萨布兰卡哈桑二世大学举行。本次活动由浙江省人民政府新闻办公室、浙江大学、卡萨布兰卡哈桑二世大学共同主办。 2026年是中摩建立战略伙伴关系十周年，也是“中非人文交流年”。活动通过“中国历代绘画大系”收录的宋代绘画精品图像调色打样稿展示、虚拟现实数字化展项以及非遗文化互动体验等形式，向摩洛哥各界介绍宋画体现的中华美学传统，呈现中华优秀传统文化创造性转化、创新性发展的实践，进一步提升浙江文化品牌的国际影响力。 活动中，哈桑二世大学校长侯赛因·阿兹杜格，浙江大学发展委员会副主席叶民，哈桑二世大学法律、经济与社会科学学院副院长拉利布·穆莱·哈比卜先后致辞。 侯赛因·阿兹杜格校长表示，2026年适逢摩中建立战略伙伴关系十周年，为两国深化高等教育、科研与文化领域合作带来重要契机。本次“中国历代绘画大系”交流推广活动，让摩洛哥各界得以领略宋代绘画承载的艺术传统与人文哲思，感受中华文明对人与自然关系的独特理解。向哈桑二世大学捐赠“中国历代绘画大系”相关典籍的倡议，切实充实了学校文献馆藏，助力师生开展相关研究。哈桑二世大学坚持推进国际开放办学，…",
     "og": "浙江大学求是新闻网",
     "sg": "official"
    }
@@ -3226,15 +3243,15 @@
    "key": "zju_news",
    "name": "浙江大学求是新闻网",
    "source_group": "official",
-   "count": 92,
-   "status": "no_recent",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-03T11:14:01+08:00",
+   "count": 93,
+   "status": "ok",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/",
    "source_id": "zju_news",
    "kind": "list",
-   "new": 0
+   "new": 1
   },
   {
    "key": "src:浙江大学",
@@ -3248,7 +3265,7 @@
    "source_group": "official",
    "count": 22,
    "status": "no_recent",
-   "last_checked": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
    "last_new": "2026-12-02T00:51:29+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://libweb.zju.edu.cn/",
@@ -3262,8 +3279,8 @@
    "source_group": "official",
    "count": 10,
    "status": "ok",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "first_seen": "2026-10-11T19:00:15+08:00",
    "url": "http://www.grs.zju.edu.cn/",
    "source_id": "zju_grs",
@@ -3276,7 +3293,7 @@
    "source_group": "official",
    "count": 9,
    "status": "no_recent",
-   "last_checked": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
    "last_new": "2026-12-02T20:08:02+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/24344/list.htm",
@@ -3290,8 +3307,8 @@
    "source_group": "official",
    "count": 6,
    "status": "ok",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/kxtt/list.htm",
    "source_id": "zju_news_kxtt",
@@ -3310,8 +3327,8 @@
    "source_group": "official",
    "count": 2,
    "status": "ok",
-   "last_checked": "2026-12-04T00:12:53+08:00",
-   "last_new": "2026-12-04T00:12:53+08:00",
+   "last_checked": "2026-12-04T09:36:43+08:00",
+   "last_new": "2026-12-04T09:36:43+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://zdzsc.zju.edu.cn/",
    "source_id": "zju_zdzsc",
@@ -3334,13 +3351,13 @@
   {
    "id": "official",
    "sources": 6,
-   "count": 141
+   "count": 142
   }
  ],
  "category_totals": [
   {
    "name": "校园动态",
-   "count": 63
+   "count": 64
   },
   {
    "name": "院系资讯",
@@ -3386,7 +3403,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 141
+   "count": 142
   },
   {
    "intent_group": "activity",
