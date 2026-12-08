@@ -1,19 +1,19 @@
 {
  "campus": "sjtu",
  "campus_name": "上交知道",
- "scraped_at": "2026-12-07T22:19:29+08:00",
- "site_last_sync": "2026-12-07T22:19:29+08:00",
+ "scraped_at": "2026-12-08T11:18:22+08:00",
+ "site_last_sync": "2026-12-08T11:18:22+08:00",
  "interval_minutes": null,
- "total_all": 515,
- "fetched": 515,
+ "total_all": 514,
+ "fetched": 514,
  "truncated": false,
  "import_source": "items-sjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-07T22:19:29+08:00",
+  "at": "2026-12-08T11:18:22+08:00",
   "added": 11,
   "updated": 0,
-  "items": 515,
+  "items": 514,
   "source": "items-sjtu.json",
   "crawl_new": 11
  },
@@ -32,7 +32,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "name": "上海交大学生事务中心",
    "new": 0,
@@ -45,8 +45,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "name": "上海交大国际合作与交流处",
    "new": 1,
    "source_id": "sjtu_global",
@@ -58,8 +58,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "name": "上海交大研究生院",
    "new": 1,
    "source_id": "sjtu_gs",
@@ -71,8 +71,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "name": "上海交大新闻网·交大要闻",
    "new": 1,
    "source_id": "sjtu_jdyw",
@@ -84,7 +84,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-12-05T05:45:57+08:00",
    "name": "上海交大教务处",
    "new": 0,
@@ -97,7 +97,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-12-04T00:12:46+08:00",
    "name": "上海交通大学通知公告",
    "new": 0,
@@ -110,7 +110,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-12-07T17:14:06+08:00",
    "name": "上海交大新闻网·综合新闻",
    "new": 0,
@@ -123,8 +123,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "name": "上海交大本科招生",
    "new": 8,
    "source_id": "sjtu_zsb",
@@ -138,8 +138,8 @@
    "count": 34,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -151,8 +151,8 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -164,8 +164,8 @@
    "count": 5,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -177,8 +177,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -190,8 +190,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -203,8 +203,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -216,15 +216,15 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-07T22:21:07+08:00",
-   "first_seen": "2026-12-07T22:21:07+08:00",
+   "last_checked": "2026-12-08T11:19:45+08:00",
+   "first_seen": "2026-12-08T11:19:45+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-sjtu.json 导入：新增 11 条 / 更新 0 条 / 现有 515 条"
+  "由 items-sjtu.json 导入：新增 11 条 / 更新 0 条 / 现有 514 条"
  ],
  "items": [
   {
@@ -8788,28 +8788,6 @@
    }
   },
   {
-   "i": "https://www.sjtu.edu.cn/tg/20260729/225125.html",
-   "t": "关于开展第九届上海交通大学网络文化节作品征集的通知",
-   "s": "上海交通大学通知公告",
-   "si": "sjtu_tg",
-   "d": "2026-09-09T09:00:00+08:00",
-   "u": "https://www.sjtu.edu.cn/tg/20260729/225125.html",
-   "c": "院系资讯",
-   "g": "information",
-   "en": "",
-   "ens": "",
-   "dt": {
-    "tx": "各单位党委： 为深入贯彻党的二十大和二十届四中全会精神，学习贯彻习近平总书记关于网络强国的重要思想和习近平总书记关于教育的重要论述，落实全国教育大会精神，创新网络育人机制载体，优化网络文化内容供给，引导全校师生积极参与网络文化建设、争做校园好网民、共筑教育强国梦，学校决定开展第九届上海交通大学网络文化节作品征集。现将有关事宜通知如下。 一、活动主题 网聚强国力量，共育时代新人 二、活动组织 主办单位：中共上海交通大学委员会 承办单位：党委宣传部（网宣办）、学生工作指导委员会（团委） 三、活动对象 教师组参与对象为全校教职医务人员。 学生组参与对象为上海交通大学全日制在校学生。 四、作品征集 时间：即日起至2026年9月30日。活动包括作品征集和遴选展示两个阶段。 教师组征集优秀网络文章、优秀工作案例、优秀微课、优秀新媒体作品、优秀“AI+思政”作品共计5类作品。学生组分为光影趣青春、影像创意汇、网图新视界、网语青年说、校园好声音、数智新技艺、网创梦工厂7个赛道。（详见《第九届上海交通大学网络文化节作品征集工作方案》）。 院系、部处、直属单位联络人将作品收集汇总后，上传至 https://shwlwh.yiban.cn/#/…",
-    "tm": "即日起至2026年9月30日。活动包括作品征集和遴选展示两个阶段。",
-    "og": "中共上海交通大学委员会",
-    "ev": [
-     "2026-09-30T09:00:00+08:00",
-     null
-    ],
-    "sg": "official"
-   }
-  },
-  {
    "i": "https://news.sjtu.edu.cn/jdyw/20261207/228330.html",
    "t": "高校科技成果转移转化人才培训基地授牌暨“科产融创·技术转移·实战人才”研修班开班 2026年12月5日下午，“高校科技成果转移转化人才培训基地”授牌暨“科产融创·技术转移·实战人才研修班”开班仪式在上海交通大学徐汇校区浩然高科技大厦中银报告厅举行。活动由中国高等教育学会指导，中国高等教育培训中心、上海交通大学安泰经济与管理学院、上海交通大学中银科技金融学院联合主办，中国高等教育学会科技服务专家指导…",
    "s": "上海交大新闻网·交大要闻",
@@ -9088,7 +9066,7 @@
    "source_group": "official",
    "count": 202,
    "status": "no_recent",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-12-07T17:14:06+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/zhxw/",
@@ -9102,8 +9080,8 @@
    "source_group": "official",
    "count": 156,
    "status": "ok",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/jdyw/",
    "source_id": "sjtu_jdyw",
@@ -9116,7 +9094,7 @@
    "source_group": "official",
    "count": 46,
    "status": "no_recent",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-12-05T05:45:57+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.sjtu.edu.cn/",
@@ -9134,9 +9112,9 @@
    "key": "sjtu_tg",
    "name": "上海交通大学通知公告",
    "source_group": "official",
-   "count": 31,
+   "count": 30,
    "status": "no_recent",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-12-04T00:12:46+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://www.sjtu.edu.cn/tg/",
@@ -9150,7 +9128,7 @@
    "source_group": "official",
    "count": 16,
    "status": "no_recent",
-   "last_checked": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://affairs.sjtu.edu.cn/",
@@ -9164,8 +9142,8 @@
    "source_group": "official",
    "count": 9,
    "status": "ok",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://global.sjtu.edu.cn/announcement",
    "source_id": "sjtu_global",
@@ -9178,8 +9156,8 @@
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.sjtu.edu.cn/announcement/work",
    "source_id": "sjtu_gs",
@@ -9204,8 +9182,8 @@
    "source_group": "official",
    "count": 3,
    "status": "ok",
-   "last_checked": "2026-12-07T22:19:06+08:00",
-   "last_new": "2026-12-07T22:19:06+08:00",
+   "last_checked": "2026-12-08T11:17:58+08:00",
+   "last_new": "2026-12-08T11:17:58+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://admissions.sjtu.edu.cn/",
    "source_id": "sjtu_zsb",
@@ -9246,13 +9224,13 @@
   {
    "id": "official",
    "sources": 8,
-   "count": 468
+   "count": 467
   }
  ],
  "category_totals": [
   {
    "name": "院系资讯",
-   "count": 113
+   "count": 112
   },
   {
    "name": "讲座活动",
@@ -9302,7 +9280,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 333
+   "count": 332
   },
   {
    "intent_group": "activity",
