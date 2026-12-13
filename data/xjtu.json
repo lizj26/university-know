@@ -1,21 +1,21 @@
 {
  "campus": "xjtu",
  "campus_name": "西交知道",
- "scraped_at": "2026-12-13T13:27:44+08:00",
- "site_last_sync": "2026-12-13T13:27:44+08:00",
+ "scraped_at": "2026-12-13T21:59:36+08:00",
+ "site_last_sync": "2026-12-13T21:59:36+08:00",
  "interval_minutes": null,
- "total_all": 594,
- "fetched": 594,
+ "total_all": 595,
+ "fetched": 595,
  "truncated": false,
  "import_source": "items-xjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-13T13:27:44+08:00",
-  "added": 7,
+  "at": "2026-12-13T21:59:36+08:00",
+  "added": 9,
   "updated": 0,
-  "items": 594,
+  "items": 595,
   "source": "items-xjtu.json",
-  "crawl_new": 7
+  "crawl_new": 9
  },
  "wechat_accounts": [
   "西安交大网信中心",
@@ -28,7 +28,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
    "last_new": "2026-12-09T20:10:49+08:00",
    "name": "西安交大研究生院",
    "new": 0,
@@ -41,7 +41,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
    "last_new": "2026-12-11T23:57:02+08:00",
    "name": "西安交大教务处",
    "new": 0,
@@ -54,12 +54,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-13T13:27:34+08:00",
-   "last_new": "2026-12-12T23:12:41+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
+   "last_new": "2026-12-13T21:59:24+08:00",
    "name": "西安交大新闻网·主页新闻",
-   "new": 0,
+   "new": 2,
    "source_id": "xjtu_news",
-   "status": "no_recent",
+   "status": "ok",
    "url": "https://news.xjtu.edu.cn/zyxw.htm"
   },
   "xjtu_xsc": {
@@ -67,12 +67,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
    "last_new": "2026-12-13T13:27:34+08:00",
    "name": "西安交大学生工作部（处）",
-   "new": 1,
+   "new": 0,
    "source_id": "xjtu_xsc",
-   "status": "ok",
+   "status": "no_recent",
    "url": "https://xsc.xjtu.edu.cn/"
   },
   "xjtu_yz": {
@@ -80,10 +80,10 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-13T13:27:34+08:00",
-   "last_new": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
+   "last_new": "2026-12-13T21:59:24+08:00",
    "name": "西安交大研究生招生",
-   "new": 1,
+   "new": 2,
    "source_id": "xjtu_yz",
    "status": "ok",
    "url": "https://yz.xjtu.edu.cn/"
@@ -93,8 +93,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-13T13:27:34+08:00",
-   "last_new": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
+   "last_new": "2026-12-13T21:59:24+08:00",
    "name": "西安交大本科招生",
    "new": 5,
    "source_id": "xjtu_zs",
@@ -105,11 +105,11 @@
    "key": "wx:西安交通大学机械工程学院",
    "name": "西安交通大学机械工程学院",
    "source_group": "wechat",
-   "count": 23,
+   "count": 22,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-13T13:29:25+08:00",
-   "first_seen": "2026-12-13T13:29:25+08:00",
+   "last_checked": "2026-12-13T22:01:13+08:00",
+   "first_seen": "2026-12-13T22:01:13+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -121,8 +121,8 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-13T13:29:25+08:00",
-   "first_seen": "2026-12-13T13:29:25+08:00",
+   "last_checked": "2026-12-13T22:01:13+08:00",
+   "first_seen": "2026-12-13T22:01:13+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -134,17 +134,51 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-13T13:29:25+08:00",
-   "first_seen": "2026-12-13T13:29:25+08:00",
+   "last_checked": "2026-12-13T22:01:13+08:00",
+   "first_seen": "2026-12-13T22:01:13+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-xjtu.json 导入：新增 7 条 / 更新 0 条 / 现有 594 条"
+  "由 items-xjtu.json 导入：新增 9 条 / 更新 0 条 / 现有 595 条"
  ],
  "items": [
+  {
+   "i": "https://news.xjtu.edu.cn/info/1219/237285.htm",
+   "t": "西安交大举行深入学习宣传贯彻党的二十届五中全会精神座谈交流会",
+   "s": "西安交大新闻网·主页新闻",
+   "si": "xjtu_news",
+   "d": "2026-12-13T09:00:00+08:00",
+   "u": "https://news.xjtu.edu.cn/info/1219/237285.htm",
+   "c": "院系资讯",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "在全校上下深入学习宣传贯彻党的二十届五中全会精神之际，12月11日上午，西安交通大学在马克思主义学院举行座谈交流会，围绕学好讲好党的二十届五中全会精神交流体会和做法，推动全会精神在广大师生中走深走实、入脑入心。校党委书记吴国生参加会议并作示范宣讲，党委常委、组织部部长、马克思主义学院党委书记周远主持会议。有关部门负责同志和学校党的二十届五中全会精神宣讲团代表参会交流。 会上，吴国生带领与会同志重温习近平总书记重要指示精神，聚焦全会的开创性意义和全会部署的战略任务、重大举措等方面深入宣讲。党委宣传部、党委学工部、马克思主义学院负责同志及学生微宣讲团指导教师汇报了学校全会精神有关宣讲情况。领导干部队伍代表郭虎、郝亚楠，理论专家队伍代表靳小勇，辅导员队伍代表孟建芳及学生队伍代表李明分别交流了备课思路和宣讲情况。会议还邀请马克思主义学院副院长陈建兵教授领学党的二十届五中全会精神。 吴国生强调，要把学习宣传贯彻党的二十届五中全会精神作为当前和今后一个时期的重大政治任务，发挥思政课主渠道作用，推动全会精神进教材、进课堂、进头脑。紧扣五个“全面准确”要求，严守宣讲内容规范底线，统筹四支宣讲队伍分层分类开展宣讲。坚持知行合一，把坚持和加强党…",
+    "og": "西安交大新闻网·主页新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.xjtu.edu.cn/info/1219/237230.htm",
+   "t": "传承西迁薪火 服务健康中国",
+   "s": "西安交大新闻网·主页新闻",
+   "si": "xjtu_news",
+   "d": "2026-12-13T09:00:00+08:00",
+   "u": "https://news.xjtu.edu.cn/info/1219/237230.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "12月10日，西安交通大学医学高质量发展大会在中国西部科技创新港召开。大会以“传承西迁薪火，服务健康中国”为主题，聚焦医学创新与高质量发展，共谋“十五五”医学事业发展新路径。 陕西省委副书记邢善萍，省政协副主席孙科，国家卫生健康委科技教育司副司长、一级巡视员陈昕煜，民政部养老服务司副司长张陶，国家中医药管理局中西医结合与少数民族医药司副司长欧阳波，西安交通大学党委书记吴国生，校长、中国工程院院士张立群，两院院士郑南宁、邱爱慈、樊代明、宁光、管晓宏、郭烈锦、郭万林、胡德文、苏光辉等出席。省市有关部门、兄弟高校、科研院所和企业负责人，校领导马博虎、柴渭、单智伟、王欢、邵金友，党委常委成进，校长助理、医学部党委书记黄忠德，学校退休领导、附属医院代表等参加。大会主体环节由校党委常委、常务副校长别朝红主持。 吴国生在致辞中回顾了学校医学教育扎根西部、服务国家的奋斗历程，介绍了医学高质量发展的战略谋划和顶层设计，围绕深化医学教育改革、推进医科与多学科交叉融合、强化医教研协同明晰了重点攻坚方向。他表示，举办本次大会，是学校深入学习贯彻习近平总书记在全国卫生与健康大会上的重要讲话精神、服务健康中国建设的务实举措和具体行动，彰显了学校加快推动…",
+    "og": "西安交大新闻网·主页新闻",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://xsc.xjtu.edu.cn/info/1085/16959.htm",
    "t": "“四个一百”育人行动",
@@ -10334,23 +10368,6 @@
     "og": "西安交通大学机械工程学院",
     "ab": "学院新闻"
    }
-  },
-  {
-   "i": "https://mp.weixin.qq.com/s?__biz=MzUyMDM3NzE3Nw==&mid=2247504043&idx=1&sn=b751f23711afc47875e5081239721944&chksm=f9e9d69dce9e5f8b535706b99f3138a264b2d226780b508c8aaf4e695f9c075176f430b19eb5",
-   "t": "机械工程学院举行2026级本科生开学典礼暨开学第一课",
-   "s": "西安交通大学机械工程学院",
-   "si": null,
-   "d": "2026-09-14T17:54:36+08:00",
-   "u": "https://mp.weixin.qq.com/s?__biz=MzUyMDM3NzE3Nw==&mid=2247504043&idx=1&sn=b751f23711afc47875e5081239721944&chksm=f9e9d69dce9e5f8b535706b99f3138a264b2d226780b508c8aaf4e695f9c075176f430b19eb5",
-   "c": "学业教务",
-   "g": "information",
-   "en": "",
-   "ens": "",
-   "dt": {
-    "sg": "wechat",
-    "og": "西安交通大学机械工程学院",
-    "ab": "学院新闻"
-   }
   }
  ],
  "sources": [
@@ -10358,29 +10375,29 @@
    "key": "xjtu_news",
    "name": "西安交大新闻网·主页新闻",
    "source_group": "official",
-   "count": 366,
-   "status": "no_recent",
-   "last_checked": "2026-12-13T13:27:34+08:00",
-   "last_new": "2026-12-12T23:12:41+08:00",
+   "count": 368,
+   "status": "ok",
+   "last_checked": "2026-12-13T21:59:24+08:00",
+   "last_new": "2026-12-13T21:59:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.xjtu.edu.cn/zyxw.htm",
    "source_id": "xjtu_news",
    "kind": "list",
-   "new": 0
+   "new": 2
   },
   {
    "key": "xjtu_xsc",
    "name": "西安交大学生工作部（处）",
    "source_group": "official",
    "count": 68,
-   "status": "ok",
-   "last_checked": "2026-12-13T13:27:34+08:00",
+   "status": "no_recent",
+   "last_checked": "2026-12-13T21:59:24+08:00",
    "last_new": "2026-12-13T13:27:34+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://xsc.xjtu.edu.cn/",
    "source_id": "xjtu_xsc",
    "kind": "list",
-   "new": 1
+   "new": 0
   },
   {
    "key": "xjtu_jwc",
@@ -10388,7 +10405,7 @@
    "source_group": "official",
    "count": 67,
    "status": "no_recent",
-   "last_checked": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
    "last_new": "2026-12-11T23:57:02+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.xjtu.edu.cn/",
@@ -10402,7 +10419,7 @@
    "source_group": "official",
    "count": 50,
    "status": "no_recent",
-   "last_checked": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
    "last_new": "2026-12-09T20:10:49+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.xjtu.edu.cn/",
@@ -10414,7 +10431,7 @@
    "key": "src:西安交通大学机械工程学院",
    "name": "西安交通大学机械工程学院",
    "source_group": "wechat",
-   "count": 23
+   "count": 22
   },
   {
    "key": "xjtu_yz",
@@ -10422,13 +10439,13 @@
    "source_group": "official",
    "count": 12,
    "status": "ok",
-   "last_checked": "2026-12-13T13:27:34+08:00",
-   "last_new": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
+   "last_new": "2026-12-13T21:59:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://yz.xjtu.edu.cn/",
    "source_id": "xjtu_yz",
    "kind": "list",
-   "new": 1
+   "new": 2
   },
   {
    "key": "src:西安交通大学管理学院",
@@ -10442,8 +10459,8 @@
    "source_group": "official",
    "count": 3,
    "status": "ok",
-   "last_checked": "2026-12-13T13:27:34+08:00",
-   "last_new": "2026-12-13T13:27:34+08:00",
+   "last_checked": "2026-12-13T21:59:24+08:00",
+   "last_new": "2026-12-13T21:59:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://zs.xjtu.edu.cn/",
    "source_id": "xjtu_zs",
@@ -10461,26 +10478,26 @@
   {
    "id": "wechat",
    "sources": 3,
-   "count": 28
+   "count": 27
   },
   {
    "id": "official",
    "sources": 6,
-   "count": 566
+   "count": 568
   }
  ],
  "category_totals": [
   {
    "name": "院系资讯",
-   "count": 108
+   "count": 109
   },
   {
    "name": "学业教务",
-   "count": 104
+   "count": 103
   },
   {
    "name": "校园动态",
-   "count": 79
+   "count": 80
   },
   {
    "name": "讲座活动",
@@ -10522,7 +10539,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 366
+   "count": 367
   },
   {
    "intent_group": "activity",
