@@ -1,21 +1,21 @@
 {
  "campus": "sjtu",
  "campus_name": "上交知道",
- "scraped_at": "2026-12-16T07:54:23+08:00",
- "site_last_sync": "2026-12-16T07:54:23+08:00",
+ "scraped_at": "2026-12-16T14:52:23+08:00",
+ "site_last_sync": "2026-12-16T14:52:23+08:00",
  "interval_minutes": null,
- "total_all": 578,
- "fetched": 578,
+ "total_all": 581,
+ "fetched": 581,
  "truncated": false,
  "import_source": "items-sjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-16T07:54:23+08:00",
-  "added": 11,
+  "at": "2026-12-16T14:52:23+08:00",
+  "added": 14,
   "updated": 0,
-  "items": 578,
+  "items": 581,
   "source": "items-sjtu.json",
-  "crawl_new": 11
+  "crawl_new": 14
  },
  "wechat_accounts": [
   "上海交通大学外国语学院",
@@ -31,7 +31,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "name": "上海交大学生事务中心",
    "new": 0,
@@ -44,8 +44,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "name": "上海交大国际合作与交流处",
    "new": 1,
    "source_id": "sjtu_global",
@@ -57,8 +57,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "name": "上海交大研究生院",
    "new": 1,
    "source_id": "sjtu_gs",
@@ -70,8 +70,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "name": "上海交大新闻网·交大要闻",
    "new": 2,
    "source_id": "sjtu_jdyw",
@@ -83,7 +83,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
    "last_new": "2026-12-14T23:02:00+08:00",
    "name": "上海交大教务处",
    "new": 0,
@@ -96,7 +96,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
    "last_new": "2026-12-10T22:56:08+08:00",
    "name": "上海交通大学通知公告",
    "new": 0,
@@ -109,12 +109,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-14T23:02:00+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "name": "上海交大新闻网·综合新闻",
-   "new": 0,
+   "new": 3,
    "source_id": "sjtu_zhxw",
-   "status": "no_recent",
+   "status": "ok",
    "url": "https://news.sjtu.edu.cn/zhxw/"
   },
   "sjtu_zsb": {
@@ -122,8 +122,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "name": "上海交大本科招生",
    "new": 7,
    "source_id": "sjtu_zsb",
@@ -137,8 +137,8 @@
    "count": 38,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-16T07:55:45+08:00",
-   "first_seen": "2026-12-16T07:55:45+08:00",
+   "last_checked": "2026-12-16T14:54:09+08:00",
+   "first_seen": "2026-12-16T14:54:09+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -150,8 +150,8 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-16T07:55:45+08:00",
-   "first_seen": "2026-12-16T07:55:45+08:00",
+   "last_checked": "2026-12-16T14:54:09+08:00",
+   "first_seen": "2026-12-16T14:54:09+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -163,8 +163,8 @@
    "count": 5,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-16T07:55:45+08:00",
-   "first_seen": "2026-12-16T07:55:45+08:00",
+   "last_checked": "2026-12-16T14:54:09+08:00",
+   "first_seen": "2026-12-16T14:54:09+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -176,8 +176,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-16T07:55:45+08:00",
-   "first_seen": "2026-12-16T07:55:45+08:00",
+   "last_checked": "2026-12-16T14:54:09+08:00",
+   "first_seen": "2026-12-16T14:54:09+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -189,8 +189,8 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-16T07:55:45+08:00",
-   "first_seen": "2026-12-16T07:55:45+08:00",
+   "last_checked": "2026-12-16T14:54:09+08:00",
+   "first_seen": "2026-12-16T14:54:09+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -202,17 +202,51 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-16T07:55:45+08:00",
-   "first_seen": "2026-12-16T07:55:45+08:00",
+   "last_checked": "2026-12-16T14:54:09+08:00",
+   "first_seen": "2026-12-16T14:54:09+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-sjtu.json 导入：新增 11 条 / 更新 0 条 / 现有 578 条"
+  "由 items-sjtu.json 导入：新增 14 条 / 更新 0 条 / 现有 581 条"
  ],
  "items": [
+  {
+   "i": "https://news.sjtu.edu.cn/zhxw/20261216/228592.html",
+   "t": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U",
+   "s": "上海交大新闻网·综合新闻",
+   "si": "sjtu_zhxw",
+   "d": "2026-12-16T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/zhxw/20261216/228592.html",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "当大模型从“回答问题”走向“自主执行任务”，行业在追求更强模型的同时，也需要一把能丈量“智能体操作系统”的尺子。 12月5日，中国人工智能大会上，由上海交通大学联合蚂蚁集团研发的、聚焦智能体操作系统评测基准的Act4U-Bench正式发布。它为“智能体操作系统”给出了可量化的系统性定义，并配套了完整的评测体系。 Act4U-Bench系统界定AgentOS Agent（智能体）是当下全球 AI 圈最热的关键词之一，但一个现实是：各家厂商都在谈“Agent 能力”与“AgentOS”，却缺少统一的标尺。 从 2024 年到 2026年，工业界与学术界在 AgentOS 上同时下注，但路径明显两极化：一端押注终端重构，强调意图驱动、主动智能、天生跨端；另一端则聚焦控制平面重构，更看重可审计、确定性执行与多智能体协同。两条路径至今没有收敛，而目前市面上的AgentOS类产品，普遍缺乏统一的 API 规范、公认的内存管理机制和稳定的运行时环境，亟待一个行业共识与评测基准，推动Agent 有序、高质量发展。 上海交大与蚂蚁集团联合发布的评测基准，把 AgentOS 定义为以 AI Agent 为核心调度单元的跨端可信系统，是 AI A…",
+    "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.sjtu.edu.cn/zhxw/20261216/228589.html",
+   "t": "溥渊未来技术学院本科生赵珈羽获2026年度国家自然科学基金青年学生基础研究项目（本科生）资助",
+   "s": "上海交大新闻网·综合新闻",
+   "si": "sjtu_zhxw",
+   "d": "2026-12-16T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/zhxw/20261216/228589.html",
+   "c": "奖助评优",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "上海交通大学溥渊未来技术学院健康科学与技术专业2024级本科生赵珈羽负责的项目《面向非配对多模态单细胞数据的可解释协同聚类方法研究》，获2026年度国家自然科学基金青年学生基础研究项目（本科生）资助。项目在学院长聘教轨副教授辛弘毅指导下开展，旨在整合来自不同样本的单细胞RNA、染色质可及性和蛋白质数据，研究细胞类型及其状态变化背后的分子关联。 图1 项目研究方法 项目简介 同一细胞类型在不同疾病环境中可能呈现不同的功能状态。染色质可及性、RNA表达和蛋白质丰度分别从调控、转录与功能相关分子层面提供线索，但这些数据常来自不同细胞、供体或实验平台，缺少逐个细胞的对应关系。如何联系这些分散的观测，同时保留相近细胞亚型之间的差异，是本项目关注的核心问题。 项目拟从同类细胞的群体特征入手，构建代表相似细胞分子信号的“细胞原型”，以减少单细胞测量中的随机波动。在此基础上，联合识别不同样本中的细胞类型、筛选标志分子，并分析开放染色质区域、基因表达与蛋白质丰度之间的候选关联。 研究将进一步比较上述关联在不同供体和条件下的表现，区分相对稳定的细胞类型特征与疾病等条件相关的状态变化。例如，在同一T细胞亚型内，考察基因表达变化是否伴随相关染色质区…",
+    "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://mp.weixin.qq.com/s?__biz=Mzg3NTg3ODAyNw==&mid=2247489629&idx=2&sn=c652f0073bffb9d2dd92b72c3d42266c&chksm=cf3b9bb9f84c12af38dc38c41a6432604a8e89a57f4866d4f291cc32dc4a1ff30a12df0ef052",
    "t": "开学通知｜院长领衔“数智时代的心理健康”微专业首开课",
@@ -245,6 +279,23 @@
     "sg": "wechat",
     "og": "上海交通大学非学历教育",
     "ab": "招生宣传"
+   }
+  },
+  {
+   "i": "https://news.sjtu.edu.cn/zhxw/20261216/228593.html",
+   "t": "2026年计算机学院概念验证项目（无锡专项）首批路演评审活动举行",
+   "s": "上海交大新闻网·综合新闻",
+   "si": "sjtu_zhxw",
+   "d": "2026-12-15T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/zhxw/20261216/228593.html",
+   "c": "学术科研",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "2026年12月9日，上海交通大学计算机学院概念验证项目（无锡专项）首批路演评审活动举行。本次项目征集得到科研团队的积极响应，共有24个高质量项目通过初审，其中14个项目参加首批路演。活动聚焦科研成果早期验证与产业应用，汇聚政府、科研、成果转化及投资等领域的专业力量，推动创新成果与产业需求对接。 风和投资管理公司创始人吴炯，菡源资产董事总经理顾冰，东方富海合伙人、上海管理总部总经理王兵，无锡市产业创新研究院副院长刘玉军，无锡翠屏山旅游度假区经发局负责人徐泽元、挂职副局长李伟、副处长李晓旋，无锡映月私募基金管理有限公司总经理张丽嬿等政府和产业界专家应邀参加活动。 上海交通大学计算机学院党委书记朱浩瑾，计算机学院副院长、网络空间安全学院院长谷大武，先进产业技术研究院副院长侯广峰，上海交大知识产权公司总经理吴萍、副总经理张战坡，上海交通大学计算机学院副教授兼无锡市人工智能与数据安全创新中心主任王烁，以及骆云等参加活动。 朱浩瑾在致辞中表示，概念验证是科研成果迈向实际应用的重要环节。学院将持续深化校地合作，坚持需求牵引、科学验证和协同育人，支持科研团队在真实应用场景中检验技术可行性、完善实施方案，推动科研创新、人才培养与产业发展相互…",
+    "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
    }
   },
   {
@@ -10147,15 +10198,15 @@
    "key": "sjtu_zhxw",
    "name": "上海交大新闻网·综合新闻",
    "source_group": "official",
-   "count": 232,
-   "status": "no_recent",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-14T23:02:00+08:00",
+   "count": 235,
+   "status": "ok",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/zhxw/",
    "source_id": "sjtu_zhxw",
    "kind": "list",
-   "new": 0
+   "new": 3
   },
   {
    "key": "sjtu_jdyw",
@@ -10163,8 +10214,8 @@
    "source_group": "official",
    "count": 180,
    "status": "ok",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/jdyw/",
    "source_id": "sjtu_jdyw",
@@ -10177,7 +10228,7 @@
    "source_group": "official",
    "count": 49,
    "status": "no_recent",
-   "last_checked": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
    "last_new": "2026-12-14T23:02:00+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.sjtu.edu.cn/",
@@ -10197,7 +10248,7 @@
    "source_group": "official",
    "count": 31,
    "status": "no_recent",
-   "last_checked": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
    "last_new": "2026-12-10T22:56:08+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://www.sjtu.edu.cn/tg/",
@@ -10211,7 +10262,7 @@
    "source_group": "official",
    "count": 16,
    "status": "no_recent",
-   "last_checked": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://affairs.sjtu.edu.cn/",
@@ -10225,8 +10276,8 @@
    "source_group": "official",
    "count": 9,
    "status": "ok",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://global.sjtu.edu.cn/announcement",
    "source_id": "sjtu_global",
@@ -10239,8 +10290,8 @@
    "source_group": "official",
    "count": 6,
    "status": "ok",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://admissions.sjtu.edu.cn/",
    "source_id": "sjtu_zsb",
@@ -10253,8 +10304,8 @@
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2026-12-16T07:54:02+08:00",
-   "last_new": "2026-12-16T07:54:02+08:00",
+   "last_checked": "2026-12-16T14:52:00+08:00",
+   "last_new": "2026-12-16T14:52:00+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.sjtu.edu.cn/announcement/work",
    "source_id": "sjtu_gs",
@@ -10301,7 +10352,7 @@
   {
    "id": "official",
    "sources": 8,
-   "count": 528
+   "count": 531
   }
  ],
  "category_totals": [
@@ -10319,11 +10370,11 @@
   },
   {
    "name": "学术科研",
-   "count": 63
+   "count": 64
   },
   {
    "name": "校园动态",
-   "count": 58
+   "count": 59
   },
   {
    "name": "学习成长",
@@ -10331,7 +10382,7 @@
   },
   {
    "name": "奖助评优",
-   "count": 23
+   "count": 24
   },
   {
    "name": "交流访学",
@@ -10357,7 +10408,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 368
+   "count": 371
   },
   {
    "intent_group": "activity",
