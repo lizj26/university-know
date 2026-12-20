@@ -1,24 +1,23 @@
 {
  "campus": "xjtu",
  "campus_name": "西交知道",
- "scraped_at": "2026-12-20T17:46:50+08:00",
- "site_last_sync": "2026-12-20T17:46:50+08:00",
+ "scraped_at": "2026-12-21T02:05:31+08:00",
+ "site_last_sync": "2026-12-21T02:05:31+08:00",
  "interval_minutes": null,
- "total_all": 623,
- "fetched": 623,
+ "total_all": 622,
+ "fetched": 622,
  "truncated": false,
  "import_source": "items-xjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-20T17:46:50+08:00",
-  "added": 9,
+  "at": "2026-12-21T02:05:31+08:00",
+  "added": 7,
   "updated": 0,
-  "items": 623,
+  "items": 622,
   "source": "items-xjtu.json",
-  "crawl_new": 9
+  "crawl_new": 7
  },
  "wechat_accounts": [
-  "西安交大网信中心",
   "西安交通大学机械工程学院",
   "西安交通大学管理学院"
  ],
@@ -28,7 +27,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
    "last_new": "2026-12-18T18:06:27+08:00",
    "name": "西安交大研究生院",
    "new": 0,
@@ -41,8 +40,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-20T17:46:43+08:00",
-   "last_new": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
+   "last_new": "2026-12-21T02:05:23+08:00",
    "name": "西安交大教务处",
    "new": 1,
    "source_id": "xjtu_jwc",
@@ -54,12 +53,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
    "last_new": "2026-12-20T17:46:43+08:00",
    "name": "西安交大新闻网·主页新闻",
-   "new": 2,
+   "new": 0,
    "source_id": "xjtu_news",
-   "status": "ok",
+   "status": "no_recent",
    "url": "https://news.xjtu.edu.cn/zyxw.htm"
   },
   "xjtu_xsc": {
@@ -67,7 +66,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
    "last_new": "2026-12-17T14:46:20+08:00",
    "name": "西安交大学生工作部（处）",
    "new": 0,
@@ -80,8 +79,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-20T17:46:43+08:00",
-   "last_new": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
+   "last_new": "2026-12-21T02:05:23+08:00",
    "name": "西安交大研究生招生",
    "new": 1,
    "source_id": "xjtu_yz",
@@ -93,8 +92,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-20T17:46:43+08:00",
-   "last_new": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
+   "last_new": "2026-12-21T02:05:23+08:00",
    "name": "西安交大本科招生",
    "new": 5,
    "source_id": "xjtu_zs",
@@ -108,8 +107,8 @@
    "count": 23,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-20T17:48:56+08:00",
-   "first_seen": "2026-12-20T17:48:56+08:00",
+   "last_checked": "2026-12-21T02:07:27+08:00",
+   "first_seen": "2026-12-21T02:07:27+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -121,28 +120,15 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-20T17:48:56+08:00",
-   "first_seen": "2026-12-20T17:48:56+08:00",
-   "url": "https://mp.weixin.qq.com/",
-   "source_id": "",
-   "kind": "wechat-links"
-  },
-  "wx:西安交大网信中心": {
-   "key": "wx:西安交大网信中心",
-   "name": "西安交大网信中心",
-   "source_group": "wechat",
-   "count": 1,
-   "new": 0,
-   "status": "ok",
-   "last_checked": "2026-12-20T17:48:56+08:00",
-   "first_seen": "2026-12-20T17:48:56+08:00",
+   "last_checked": "2026-12-21T02:07:27+08:00",
+   "first_seen": "2026-12-21T02:07:27+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-xjtu.json 导入：新增 9 条 / 更新 0 条 / 现有 623 条"
+  "由 items-xjtu.json 导入：新增 7 条 / 更新 0 条 / 现有 622 条"
  ],
  "items": [
   {
@@ -10815,23 +10801,6 @@
     "og": "西安交大学生工作部（处）",
     "sg": "official"
    }
-  },
-  {
-   "i": "https://mp.weixin.qq.com/s/k8lUw7XiTVogb0jTBZ_rGQ",
-   "t": "赛事升级｜西安交通大学高校 “AI + 教育” 创新应用技能大赛重磅升级",
-   "s": "西安交大网信中心",
-   "si": null,
-   "d": "2026-09-21T19:54:55+08:00",
-   "u": "https://mp.weixin.qq.com/s/k8lUw7XiTVogb0jTBZ_rGQ",
-   "c": "学习成长",
-   "g": "activity",
-   "en": "",
-   "ens": "",
-   "dt": {
-    "sg": "wechat",
-    "og": "西安交大网信中心",
-    "ab": ""
-   }
   }
  ],
  "sources": [
@@ -10840,14 +10809,14 @@
    "name": "西安交大新闻网·主页新闻",
    "source_group": "official",
    "count": 397,
-   "status": "ok",
-   "last_checked": "2026-12-20T17:46:43+08:00",
+   "status": "no_recent",
+   "last_checked": "2026-12-21T02:05:23+08:00",
    "last_new": "2026-12-20T17:46:43+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.xjtu.edu.cn/zyxw.htm",
    "source_id": "xjtu_news",
    "kind": "list",
-   "new": 2
+   "new": 0
   },
   {
    "key": "xjtu_xsc",
@@ -10855,7 +10824,7 @@
    "source_group": "official",
    "count": 72,
    "status": "no_recent",
-   "last_checked": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
    "last_new": "2026-12-17T14:46:20+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://xsc.xjtu.edu.cn/",
@@ -10869,7 +10838,7 @@
    "source_group": "official",
    "count": 57,
    "status": "no_recent",
-   "last_checked": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
    "last_new": "2026-12-18T18:06:27+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.xjtu.edu.cn/",
@@ -10883,8 +10852,8 @@
    "source_group": "official",
    "count": 53,
    "status": "ok",
-   "last_checked": "2026-12-20T17:46:43+08:00",
-   "last_new": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
+   "last_new": "2026-12-21T02:05:23+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.xjtu.edu.cn/",
    "source_id": "xjtu_jwc",
@@ -10903,8 +10872,8 @@
    "source_group": "official",
    "count": 13,
    "status": "ok",
-   "last_checked": "2026-12-20T17:46:43+08:00",
-   "last_new": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
+   "last_new": "2026-12-21T02:05:23+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://yz.xjtu.edu.cn/",
    "source_id": "xjtu_yz",
@@ -10923,26 +10892,20 @@
    "source_group": "official",
    "count": 3,
    "status": "ok",
-   "last_checked": "2026-12-20T17:46:43+08:00",
-   "last_new": "2026-12-20T17:46:43+08:00",
+   "last_checked": "2026-12-21T02:05:23+08:00",
+   "last_new": "2026-12-21T02:05:23+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://zs.xjtu.edu.cn/",
    "source_id": "xjtu_zs",
    "kind": "list",
    "new": 5
-  },
-  {
-   "key": "src:西安交大网信中心",
-   "name": "西安交大网信中心",
-   "source_group": "wechat",
-   "count": 1
   }
  ],
  "groups": [
   {
    "id": "wechat",
-   "sources": 3,
-   "count": 28
+   "sources": 2,
+   "count": 27
   },
   {
    "id": "official",
@@ -10969,7 +10932,7 @@
   },
   {
    "name": "学习成长",
-   "count": 74
+   "count": 73
   },
   {
    "name": "学术科研",
@@ -11007,7 +10970,7 @@
   },
   {
    "intent_group": "activity",
-   "count": 234
+   "count": 233
   }
  ]
 }
