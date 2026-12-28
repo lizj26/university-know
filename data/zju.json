@@ -1,21 +1,21 @@
 {
  "campus": "zju",
  "campus_name": "浙大知道",
- "scraped_at": "2026-12-28T15:37:37+08:00",
- "site_last_sync": "2026-12-28T15:37:37+08:00",
+ "scraped_at": "2026-12-28T20:35:28+08:00",
+ "site_last_sync": "2026-12-28T20:35:28+08:00",
  "interval_minutes": null,
- "total_all": 185,
- "fetched": 185,
+ "total_all": 186,
+ "fetched": 186,
  "truncated": false,
  "import_source": "items-zju.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-28T15:37:37+08:00",
-  "added": 14,
+  "at": "2026-12-28T20:35:28+08:00",
+  "added": 12,
   "updated": 0,
-  "items": 185,
+  "items": 186,
   "source": "items-zju.json",
-  "crawl_new": 14
+  "crawl_new": 13
  },
  "wechat_accounts": [
   "浙江大学",
@@ -27,8 +27,8 @@
    "first_seen": "2026-10-11T19:00:15+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "name": "浙江大学研究生院",
    "new": 3,
    "source_id": "zju_grs",
@@ -40,12 +40,12 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
    "last_new": "2026-12-28T15:36:12+08:00",
    "name": "浙江大学图书馆",
-   "new": 1,
+   "new": 0,
    "source_id": "zju_lib",
-   "status": "ok",
+   "status": "no_recent",
    "url": "https://libweb.zju.edu.cn/"
   },
   "zju_news": {
@@ -53,10 +53,10 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "name": "浙江大学求是新闻网",
-   "new": 3,
+   "new": 1,
    "source_id": "zju_news",
    "status": "ok",
    "url": "http://www.news.zju.edu.cn/"
@@ -66,10 +66,10 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "name": "浙大求是新闻网·科学头条",
-   "new": 6,
+   "new": 7,
    "source_id": "zju_news_kxtt",
    "status": "ok",
    "url": "http://www.news.zju.edu.cn/kxtt/list.htm"
@@ -79,12 +79,12 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-27T18:45:32+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "name": "浙大求是新闻网·要闻",
-   "new": 0,
+   "new": 1,
    "source_id": "zju_news_yw",
-   "status": "no_recent",
+   "status": "ok",
    "url": "http://www.news.zju.edu.cn/24344/list.htm"
   },
   "zju_zdzsc": {
@@ -92,8 +92,8 @@
    "first_seen": "2026-10-09T20:40:25+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "name": "浙江大学本科招生",
    "new": 1,
    "source_id": "zju_zdzsc",
@@ -104,11 +104,11 @@
    "key": "wx:浙江大学",
    "name": "浙江大学",
    "source_group": "wechat",
-   "count": 26,
+   "count": 25,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-28T15:38:15+08:00",
-   "first_seen": "2026-12-28T15:38:15+08:00",
+   "last_checked": "2026-12-28T20:36:10+08:00",
+   "first_seen": "2026-12-28T20:36:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -120,15 +120,15 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-28T15:38:15+08:00",
-   "first_seen": "2026-12-28T15:38:15+08:00",
+   "last_checked": "2026-12-28T20:36:10+08:00",
+   "first_seen": "2026-12-28T20:36:10+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-zju.json 导入：新增 14 条 / 更新 0 条 / 现有 185 条"
+  "由 items-zju.json 导入：新增 12 条 / 更新 0 条 / 现有 186 条"
  ],
  "items": [
   {
@@ -145,6 +145,23 @@
    "dt": {
     "tx": "企研社科大数据平台是面向社科领域学术人才培养、前沿研究与智库建设的数据需求，提供多学科、多领域最新科研数据产品的大数据平台。图书馆和公共管理学院 共同订购 该平台中的五个数据库 ，具体内容如下： 1. 环境、资源与绿色发展研究数据库（ERGD ） 。该库聚焦绿色发展核心领域，设置气候变化、生态系统、自然灾害、环境污染、能源转型、资源利用、绿色政策、绿色产业、绿色创新、上市公司绿色治理十大主题板块 。 目前 包含30 余个子库、超 10,000 个数据字段，累计收录近 9 亿条有效数据。 2. 中国公共管理专题数据库 。该库聚焦公共管理领域核心研究方向，设置政府工作报告、行政管理、公共政策、社会保障、土地资源管理五大主题板块 。 目前 包含60 余张表格、 1000 余个数据字段，累计收录超 4700 万条数据。 3. 中国社会信用水平专题数据库 。该库为量化分析信用环境的经济效应、评估政策落地效能提供结构化研究支撑。 目前包含 4 个模块、 24 张表格、 216 个数据字段，累计收录约 246 万条数据。 4. 中国夜间灯光数据库 。该库以2023 年中国行政区划矢量数据为基础，计算了各级行政区域内夜间灯光的最大值、最小值…",
     "og": "浙江大学图书馆",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "http://www.news.zju.edu.cn/2026/1228/c24344a3245877/page.htm",
+   "t": "浙江大学天文学系成立仪式暨学科发展研讨会举行",
+   "s": "浙江大学求是新闻网",
+   "si": "zju_news",
+   "d": "2026-12-28T09:00:00+08:00",
+   "u": "http://www.news.zju.edu.cn/2026/1228/c24344a3245877/page.htm",
+   "c": "讲座活动",
+   "g": "activity",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "12月26日，浙江大学天文学系成立仪式暨学科发展研讨会在紫金港校区举行。物理学院天文学系的成立，是学校进一步完善学科布局、加强基础学科建设的重要举措。校内外专家学者齐聚一堂，一同见证这一里程碑时刻。 浙江大学校长马琰铭院士致辞，并与参会嘉宾共同为天文学系揭牌、为“时间之问”天文展厅启幕。中国科学技术大学校长常进院士视频致辞。上海交通大学物理与天文学院教授景益鹏院士，浙江大学物理学院院长、浙江大学物理高等研究院院长林海青院士，中国天文学会理事长、中国科学院紫金山天文台研究员史生才院士，中国科学院国家天文台台长刘继峰出席仪式并致辞。 马琰铭向各位来宾长期以来对浙江大学的支持表示感谢。他指出，近年来，学校天文学科大力汇聚高水平师资队伍，积极向极宏观拓展科学研究，在前沿方向取得了一批成果，为天文学系的成立打下了坚实的基础。未来，学校将大力支持天文学系建设，在人才引育、平台建设、学生培养等方面创造更好条件。希望天文学系面向国家战略需求和世界科学前沿，建强师资队伍，深化拔尖创新人才培养，加快推动重点项目建设，产出更多具有国际影响力的原创性成果，为我国天文事业发展贡献力量。 常进向浙江大学天文学系的成立表示祝贺。他指出，浙江大学天文学科已…",
+    "og": "浙江大学求是新闻网",
     "sg": "official"
    }
   },
@@ -2867,6 +2884,23 @@
    }
   },
   {
+   "i": "http://www.news.zju.edu.cn/2026/0929/c23225a3210463/page.htm",
+   "t": "“寻找一粒好酶”的科研“千里路”",
+   "s": "浙大求是新闻网·科学头条",
+   "si": "zju_news_kxtt",
+   "d": "2026-10-10T09:00:00+08:00",
+   "u": "http://www.news.zju.edu.cn/2026/0929/c23225a3210463/page.htm",
+   "c": "学术科研",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "酶是什么？你可以把它想象成细胞里不知疲倦的“分子工人”，它们负责切割、拼接、搬运，让原本慢吞吞的生化反应快上成千上万倍，离开它们，海藻的降解、饲料的消化都会变得异常艰难，而这些“分子工人”绝大多数出自微生物。自然界中的微生物在漫长的演化中，各自练就了独特的“手艺”，也形成了庞大的“产酶工厂”：海洋微生物耐受盐度和温度的剧烈波动，具备降解藻类特征多糖的潜力；牛羊瘤胃及消化道里的微生物，则擅长分解饲料中的纤维与多糖组分…… 寻酶：海底泥里的\"基因金矿\" 浙江大学动物科学学院副研究员王谦和他的团队始终把“酶”作为科研工作的主线，将多种微生物资源汇聚成一座可筛选、可验证的“天然酶库”，通过基因分析、候选筛选、表达验证、酶学评价等层层环节反复打磨，从中发掘出一条条“身怀绝技”的新型功能酶。 羊栖菜，是这条寻酶之路上最有分量的“考题”。这种生长在潮间带的褐藻，看似只是海边的寻常“野菜”，体内却藏着结构独特的褐藻多糖。褐藻多糖本身是可以提取利用的功能多糖，是羊栖菜高值化利用的“富矿”，但问题恰恰也藏在这里，越是结构特殊的多糖，普通商用酶越是“啃”不动。适配性不足、降解效率低，宝贵的活性组分难以高效释放，深加工和高值化利用被卡住。“古人云，…",
+    "og": "浙大求是新闻网·科学头条",
+    "sg": "official"
+   }
+  },
+  {
    "i": "https://mp.weixin.qq.com/s/l5i9pumfCvfmMXuW_sc0sQ",
    "t": "材料科学与工程学院召开树立和践行正确政绩观学习教育师生座谈会",
    "s": "浙江大学材料科学与工程学院",
@@ -3195,23 +3229,6 @@
    }
   },
   {
-   "i": "https://mp.weixin.qq.com/s?__biz=MjM5NDgxNTQwNQ==&mid=2651029693&idx=1&sn=1df367bef75e375f27d76f6774a4a546&chksm=bd752c7f8a02a569367a85a1112817b22f536ca59f9b100d525503c9c9c34a11b79802a9e6df",
-   "t": "打破亚洲纪录！亚运赛场再夺金",
-   "s": "浙江大学",
-   "si": null,
-   "d": "2026-09-29T16:31:42+08:00",
-   "u": "https://mp.weixin.qq.com/s?__biz=MjM5NDgxNTQwNQ==&mid=2651029693&idx=1&sn=1df367bef75e375f27d76f6774a4a546&chksm=bd752c7f8a02a569367a85a1112817b22f536ca59f9b100d525503c9c9c34a11b79802a9e6df",
-   "c": "校园动态",
-   "g": "information",
-   "en": "",
-   "ens": "",
-   "dt": {
-    "sg": "wechat",
-    "og": "浙江大学",
-    "ab": "强国担当"
-   }
-  },
-  {
    "i": "http://www.grs.zju.edu.cn/2026/0703/c62964a3184800/page.htm",
    "t": "20 26-07 浙江大学召开交叉拔尖创新人才培养工作会议 2026年7月2日，浙江大学交叉拔尖创新人才培养工作在紫金港校区海纳苑举行。本次会议由研究生院院长居冰峰召集，研究生培养处处长李飞主持。会议全面回顾了学校交叉拔尖创新人才培养工作的探索与实践，并对“重点学科...",
    "s": "浙江大学研究生院",
@@ -3313,35 +3330,35 @@
    "key": "zju_news",
    "name": "浙江大学求是新闻网",
    "source_group": "official",
-   "count": 105,
+   "count": 106,
    "status": "ok",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/",
    "source_id": "zju_news",
    "kind": "list",
-   "new": 3
+   "new": 1
   },
   {
    "key": "src:浙江大学",
    "name": "浙江大学",
    "source_group": "wechat",
-   "count": 26
+   "count": 25
   },
   {
    "key": "zju_lib",
    "name": "浙江大学图书馆",
    "source_group": "official",
    "count": 25,
-   "status": "ok",
-   "last_checked": "2026-12-28T15:36:12+08:00",
+   "status": "no_recent",
+   "last_checked": "2026-12-28T20:34:05+08:00",
    "last_new": "2026-12-28T15:36:12+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://libweb.zju.edu.cn/",
    "source_id": "zju_lib",
    "kind": "list",
-   "new": 1
+   "new": 0
   },
   {
    "key": "zju_grs",
@@ -3349,8 +3366,8 @@
    "source_group": "official",
    "count": 10,
    "status": "ok",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "first_seen": "2026-10-11T19:00:15+08:00",
    "url": "http://www.grs.zju.edu.cn/",
    "source_id": "zju_grs",
@@ -3362,28 +3379,28 @@
    "name": "浙大求是新闻网·要闻",
    "source_group": "official",
    "count": 9,
-   "status": "no_recent",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-27T18:45:32+08:00",
+   "status": "ok",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/24344/list.htm",
    "source_id": "zju_news_yw",
    "kind": "list",
-   "new": 0
+   "new": 1
   },
   {
    "key": "zju_news_kxtt",
    "name": "浙大求是新闻网·科学头条",
    "source_group": "official",
-   "count": 5,
+   "count": 6,
    "status": "ok",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "http://www.news.zju.edu.cn/kxtt/list.htm",
    "source_id": "zju_news_kxtt",
    "kind": "list",
-   "new": 6
+   "new": 7
   },
   {
    "key": "zju_zdzsc",
@@ -3391,8 +3408,8 @@
    "source_group": "official",
    "count": 4,
    "status": "ok",
-   "last_checked": "2026-12-28T15:36:12+08:00",
-   "last_new": "2026-12-28T15:36:12+08:00",
+   "last_checked": "2026-12-28T20:34:05+08:00",
+   "last_new": "2026-12-28T20:34:05+08:00",
    "first_seen": "2026-10-09T20:40:25+08:00",
    "url": "https://zdzsc.zju.edu.cn/",
    "source_id": "zju_zdzsc",
@@ -3410,18 +3427,18 @@
   {
    "id": "wechat",
    "sources": 2,
-   "count": 27
+   "count": 26
   },
   {
    "id": "official",
    "sources": 6,
-   "count": 158
+   "count": 160
   }
  ],
  "category_totals": [
   {
    "name": "校园动态",
-   "count": 56
+   "count": 55
   },
   {
    "name": "院系资讯",
@@ -3429,11 +3446,11 @@
   },
   {
    "name": "讲座活动",
-   "count": 30
+   "count": 31
   },
   {
    "name": "学术科研",
-   "count": 16
+   "count": 17
   },
   {
    "name": "学业教务",
@@ -3471,7 +3488,7 @@
   },
   {
    "intent_group": "activity",
-   "count": 44
+   "count": 45
   }
  ]
 }
