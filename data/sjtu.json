@@ -1,21 +1,21 @@
 {
  "campus": "sjtu",
  "campus_name": "上交知道",
- "scraped_at": "2026-12-31T19:41:34+08:00",
- "site_last_sync": "2026-12-31T19:41:34+08:00",
+ "scraped_at": "2027-01-01T04:45:39+08:00",
+ "site_last_sync": "2027-01-01T04:45:39+08:00",
  "interval_minutes": null,
- "total_all": 636,
- "fetched": 636,
+ "total_all": 637,
+ "fetched": 637,
  "truncated": false,
  "import_source": "items-sjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2026-12-31T19:41:34+08:00",
-  "added": 17,
+  "at": "2027-01-01T04:45:39+08:00",
+  "added": 10,
   "updated": 0,
-  "items": 636,
+  "items": 637,
   "source": "items-sjtu.json",
-  "crawl_new": 17
+  "crawl_new": 10
  },
  "wechat_accounts": [
   "上海交通大学教务处",
@@ -28,7 +28,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "name": "上海交大学生事务中心",
    "new": 0,
@@ -41,8 +41,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "name": "上海交大国际合作与交流处",
    "new": 1,
    "source_id": "sjtu_global",
@@ -54,8 +54,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "name": "上海交大研究生院",
    "new": 1,
    "source_id": "sjtu_gs",
@@ -67,10 +67,10 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "name": "上海交大新闻网·交大要闻",
-   "new": 6,
+   "new": 3,
    "source_id": "sjtu_jdyw",
    "status": "ok",
    "url": "https://news.sjtu.edu.cn/jdyw/"
@@ -80,7 +80,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-12-20T01:59:48+08:00",
    "name": "上海交大教务处",
    "new": 0,
@@ -93,7 +93,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-12-29T15:49:16+08:00",
    "name": "上海交通大学通知公告",
    "new": 0,
@@ -106,12 +106,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-12-31T19:41:04+08:00",
    "name": "上海交大新闻网·综合新闻",
-   "new": 4,
+   "new": 0,
    "source_id": "sjtu_zhxw",
-   "status": "ok",
+   "status": "no_recent",
    "url": "https://news.sjtu.edu.cn/zhxw/"
   },
   "sjtu_zsb": {
@@ -119,8 +119,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "name": "上海交大本科招生",
    "new": 5,
    "source_id": "sjtu_zsb",
@@ -134,8 +134,8 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-31T19:43:27+08:00",
-   "first_seen": "2026-12-31T19:43:27+08:00",
+   "last_checked": "2027-01-01T04:47:07+08:00",
+   "first_seen": "2027-01-01T04:47:07+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -147,8 +147,8 @@
    "count": 36,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-31T19:43:27+08:00",
-   "first_seen": "2026-12-31T19:43:27+08:00",
+   "last_checked": "2027-01-01T04:47:07+08:00",
+   "first_seen": "2027-01-01T04:47:07+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -160,15 +160,15 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2026-12-31T19:43:27+08:00",
-   "first_seen": "2026-12-31T19:43:27+08:00",
+   "last_checked": "2027-01-01T04:47:07+08:00",
+   "first_seen": "2027-01-01T04:47:07+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-sjtu.json 导入：新增 17 条 / 更新 0 条 / 现有 636 条"
+  "由 items-sjtu.json 导入：新增 10 条 / 更新 0 条 / 现有 637 条"
  ],
  "items": [
   {
@@ -185,6 +185,23 @@
    "dt": {
     "tx": "近日，上海交通大学教育发展基金会在闵行校区举办两场2026年度“与交同筹”校院基金工作交流培训。来自各学院、部处、直属单位、附属医院从事基金工作的老师参会，教育发展基金会全体成员与会。发展联络处处长、教育发展基金会秘书长姜文宁作动员讲话，副处长、教育发展基金会副秘书长李毅主持。 姜文宁在动员讲话中对长期奋战在筹资一线的老师表示感谢，并指出130周年筹资数据再创历史新高，得益于饮水思源精神的传承，得益于校领导统筹全局，得益于各学院、各部门、各单位的主动对接、通力配合、多方联络和积极响应。如何把校庆积累的资源与情谊延续好、利用好，是本次交流会的重要课题。希望通过这两场交流培训，建立起覆盖全校的捐赠人服务队伍；提升从事基金工作老师们的实操技能；持续完善校院二级协同联动的筹资体系。期待在十五五期间，通过强化基金会对各单位的服务支撑，凝聚共识、信息共享、形成筹资合力。 在政策法规解读环节，浩天律师事务所合伙人、基金会特约法律顾问姚约茜校友及团队赵思亭律师对捐赠协议审核中的实务问题进行了分享，围绕捐赠用途与受益人、企业背景与付款安排、签约与履行等全流程中的常见问题和法律风险点作专业解读与合规提示；杨浦公证处副主任、全国优秀公证员蔡煜就遗…",
     "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.sjtu.edu.cn/jdyw/20261231/229002.html",
+   "t": "上海交通大学与中国东方航空集团举行战略合作签约仪式",
+   "s": "上海交大新闻网·交大要闻",
+   "si": "sjtu_jdyw",
+   "d": "2026-12-31T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/jdyw/20261231/229002.html",
+   "c": "院系资讯",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "12月31日，上海交通大学与中国东方航空集团有限公司（简称“中国东航”）战略合作签约仪式在上海交大闵行校区举行。中国东航党组书记、董事长王志清出席签约仪式，党组副书记、董事阎非等随同参加。上海交通大学校长、中国科学院院士丁奎岭，党委常委、副校长曾小勤，校长助理、党政办公室主任杨明出席签约仪式。会议由上海交通大学科学技术发展研究院副院长、先进产业技术研究院院长盛鑫军主持。 会上，阎非和曾小勤代表双方签署《中国东方航空集团有限公司—上海交通大学战略合作协议》，王志清与丁奎岭共同见签。 丁奎岭对王志清一行来访表示热烈欢迎。他表示，今年是上海交通大学建校130周年，学校坚持服务国家重大战略需求，加强基础研究和原始创新，深化产学研协同，在动力机械、控制科学、人工智能、仪器科学、电子工程、先进材料等领域形成综合学科优势。他指出，中国东航是服务国家对外开放和上海国际航运中心建设的主力军，拥有丰富的航空运行场景和广泛的国际网络，与学校学科布局和创新发展方向高度契合。多年来，双方在航空器健康管理与智能运维、飞行安全与人因工程、机场运行保障与数字化管理等方面形成务实合作成果。希望以此次签约为新起点，在科学研究、人才共育、服务合作方面持续发力，围…",
+    "og": "上海交大新闻网·交大要闻",
     "sg": "official"
    }
   },
@@ -11074,28 +11091,28 @@
    "name": "上海交大新闻网·综合新闻",
    "source_group": "official",
    "count": 267,
-   "status": "ok",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "status": "no_recent",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-12-31T19:41:04+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/zhxw/",
    "source_id": "sjtu_zhxw",
    "kind": "list",
-   "new": 4
+   "new": 0
   },
   {
    "key": "sjtu_jdyw",
    "name": "上海交大新闻网·交大要闻",
    "source_group": "official",
-   "count": 217,
+   "count": 218,
    "status": "ok",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/jdyw/",
    "source_id": "sjtu_jdyw",
    "kind": "list",
-   "new": 6
+   "new": 3
   },
   {
    "key": "sjtu_jwc",
@@ -11103,7 +11120,7 @@
    "source_group": "official",
    "count": 45,
    "status": "no_recent",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-12-20T01:59:48+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.sjtu.edu.cn/",
@@ -11123,7 +11140,7 @@
    "source_group": "official",
    "count": 29,
    "status": "no_recent",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-12-29T15:49:16+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://www.sjtu.edu.cn/tg/",
@@ -11137,7 +11154,7 @@
    "source_group": "official",
    "count": 12,
    "status": "no_recent",
-   "last_checked": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://affairs.sjtu.edu.cn/",
@@ -11151,8 +11168,8 @@
    "source_group": "official",
    "count": 10,
    "status": "ok",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://global.sjtu.edu.cn/announcement",
    "source_id": "sjtu_global",
@@ -11165,8 +11182,8 @@
    "source_group": "official",
    "count": 10,
    "status": "ok",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://admissions.sjtu.edu.cn/",
    "source_id": "sjtu_zsb",
@@ -11179,8 +11196,8 @@
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2026-12-31T19:41:04+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-01T04:45:24+08:00",
+   "last_new": "2027-01-01T04:45:24+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.sjtu.edu.cn/announcement/work",
    "source_id": "sjtu_gs",
@@ -11209,13 +11226,13 @@
   {
    "id": "official",
    "sources": 8,
-   "count": 595
+   "count": 596
   }
  ],
  "category_totals": [
   {
    "name": "院系资讯",
-   "count": 145
+   "count": 146
   },
   {
    "name": "讲座活动",
@@ -11265,7 +11282,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 411
+   "count": 412
   },
   {
    "intent_group": "activity",
