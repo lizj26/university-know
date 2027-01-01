@@ -1,21 +1,21 @@
 {
  "campus": "xjtu",
  "campus_name": "西交知道",
- "scraped_at": "2027-01-01T19:54:50+08:00",
- "site_last_sync": "2027-01-01T19:54:50+08:00",
+ "scraped_at": "2027-01-02T05:07:05+08:00",
+ "site_last_sync": "2027-01-02T05:07:05+08:00",
  "interval_minutes": null,
- "total_all": 671,
- "fetched": 671,
+ "total_all": 673,
+ "fetched": 673,
  "truncated": false,
  "import_source": "items-xjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2027-01-01T19:54:50+08:00",
-  "added": 7,
+  "at": "2027-01-02T05:07:05+08:00",
+  "added": 8,
   "updated": 0,
-  "items": 671,
+  "items": 673,
   "source": "items-xjtu.json",
-  "crawl_new": 7
+  "crawl_new": 8
  },
  "wechat_accounts": [
   "西安交通大学机械工程学院"
@@ -26,7 +26,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
    "last_new": "2026-12-30T19:22:13+08:00",
    "name": "西安交大研究生院",
    "new": 0,
@@ -39,8 +39,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "name": "西安交大教务处",
    "new": 2,
    "source_id": "xjtu_jwc",
@@ -48,14 +48,14 @@
    "url": "https://jwc.xjtu.edu.cn/"
   },
   "xjtu_news": {
-   "count": 6,
+   "count": 7,
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "name": "西安交大新闻网·主页新闻",
-   "new": 1,
+   "new": 2,
    "source_id": "xjtu_news",
    "status": "ok",
    "url": "https://news.xjtu.edu.cn/zyxw.htm"
@@ -65,7 +65,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
    "last_new": "2026-12-30T15:29:40+08:00",
    "name": "西安交大学生工作部（处）",
    "new": 0,
@@ -78,8 +78,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "name": "西安交大研究生招生",
    "new": 1,
    "source_id": "xjtu_yz",
@@ -91,8 +91,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "name": "西安交大本科招生",
    "new": 3,
    "source_id": "xjtu_zs",
@@ -106,17 +106,51 @@
    "count": 25,
    "new": 0,
    "status": "ok",
-   "last_checked": "2027-01-01T19:56:25+08:00",
-   "first_seen": "2027-01-01T19:56:25+08:00",
+   "last_checked": "2027-01-02T05:09:03+08:00",
+   "first_seen": "2027-01-02T05:09:03+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-xjtu.json 导入：新增 7 条 / 更新 0 条 / 现有 671 条"
+  "由 items-xjtu.json 导入：新增 8 条 / 更新 0 条 / 现有 673 条"
  ],
  "items": [
+  {
+   "i": "https://news.xjtu.edu.cn/info/1219/237831.htm",
+   "t": "积聚奋发向上力量，携手共启美好新程",
+   "s": "西安交大新闻网·主页新闻",
+   "si": "xjtu_news",
+   "d": "2027-01-01T09:00:00+08:00",
+   "u": "https://news.xjtu.edu.cn/info/1219/237831.htm",
+   "c": "院系资讯",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。贺词回望发展成就、展望美好新程，温暖人心、催人奋进。西安交通大学干部师生和广大校友通过多种渠道收听收看习近平主席新年贺词，纷纷表示要牢记嘱托、勇担使命，以实干实绩在强国建设、民族复兴的新征程上彰显新时代交大人的使命担当。 党委书记吴国生： 习近平主席的新年贺词温暖人心、催人奋进，饱含着对人民群众的赤子深情、对事业发展的宏阔擘画、对奋进征程的有力号召，让扎根西部办学的交大全体师生深受触动、倍增底气。西安交通大学将始终牢记习近平总书记殷切嘱托，传承弘扬“听党指挥跟党走”的西迁精神，坚持为党育人、为国育才，秉持“求实学、务实业”办学宗旨，聚焦国家重大战略需求，主动锚定高水平科技自立自强核心任务，深挖优势学科潜力，布局前沿攻关方向，努力产出更多原创性、引领性的重大创新成果。持续加强拔尖创新人才自主培养，推动人工智能赋能教育教学、科学研究和人才培养，引导广大师生主动投身西部建设主战场、科技攻关最前沿，为强国建设、民族复兴伟业贡献力量，以实际行动迎接党的二十一大胜利召开。 党委副书记、校长，中国工程院院士张立群 ：习近平主席的新年贺词回望过去一年党和国家事业…",
+    "og": "西安交大新闻网·主页新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.xjtu.edu.cn/info/1033/237836.htm",
+   "t": "【央视朝闻天下】习近平主席发表的二〇二七年新年贺词引发交大学子热烈反响",
+   "s": "西安交大新闻网·主页新闻",
+   "si": "xjtu_news",
+   "d": "2027-01-01T09:00:00+08:00",
+   "u": "https://news.xjtu.edu.cn/info/1033/237836.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "1月1日，央视新闻频道《朝闻天下》播发《同向同行、共创未来、走好新的长征路！——习近平主席二〇二七年新年贺词引发热烈反响》报道。 其中，西安交通大学机械工程专业学生罗嫣蜜妮在接受采访时表示：“我自己也是从武陵山区走出来的一个少数民族青年，我也希望在我未来的成长道路上，我能够从一个受益者变成一个回馈者，能够将自己的专业所学落在民族地区发展的大地上。” 报道链接： https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=3321863976748617296&t=1798768395638&toc_style_id=feeds_default&share_to=wechat&track_id=29086258-2e3c-448a-8c59-11ed9882af50_1798771688251",
+    "og": "西安交大新闻网·主页新闻",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://news.xjtu.edu.cn/info/1033/237833.htm",
    "t": "积聚奋发向上力量，携手共启美好新程",
@@ -11636,15 +11670,15 @@
    "key": "xjtu_news",
    "name": "西安交大新闻网·主页新闻",
    "source_group": "official",
-   "count": 422,
+   "count": 424,
    "status": "ok",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.xjtu.edu.cn/zyxw.htm",
    "source_id": "xjtu_news",
    "kind": "list",
-   "new": 1
+   "new": 2
   },
   {
    "key": "xjtu_xsc",
@@ -11652,7 +11686,7 @@
    "source_group": "official",
    "count": 78,
    "status": "no_recent",
-   "last_checked": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
    "last_new": "2026-12-30T15:29:40+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://xsc.xjtu.edu.cn/",
@@ -11666,8 +11700,8 @@
    "source_group": "official",
    "count": 72,
    "status": "ok",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.xjtu.edu.cn/",
    "source_id": "xjtu_jwc",
@@ -11680,7 +11714,7 @@
    "source_group": "official",
    "count": 58,
    "status": "no_recent",
-   "last_checked": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
    "last_new": "2026-12-30T19:22:13+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.xjtu.edu.cn/",
@@ -11700,8 +11734,8 @@
    "source_group": "official",
    "count": 11,
    "status": "ok",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://yz.xjtu.edu.cn/",
    "source_id": "xjtu_yz",
@@ -11714,8 +11748,8 @@
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2027-01-01T19:54:43+08:00",
-   "last_new": "2027-01-01T19:54:43+08:00",
+   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_new": "2027-01-02T05:07:01+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://zs.xjtu.edu.cn/",
    "source_id": "xjtu_zs",
@@ -11732,13 +11766,13 @@
   {
    "id": "official",
    "sources": 6,
-   "count": 646
+   "count": 648
   }
  ],
  "category_totals": [
   {
    "name": "院系资讯",
-   "count": 129
+   "count": 130
   },
   {
    "name": "学业教务",
@@ -11746,7 +11780,7 @@
   },
   {
    "name": "校园动态",
-   "count": 85
+   "count": 86
   },
   {
    "name": "学习成长",
@@ -11788,7 +11822,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 424
+   "count": 426
   },
   {
    "intent_group": "activity",
