@@ -1,19 +1,19 @@
 {
  "campus": "xjtu",
  "campus_name": "西交知道",
- "scraped_at": "2027-01-02T05:07:05+08:00",
- "site_last_sync": "2027-01-02T05:07:05+08:00",
+ "scraped_at": "2027-01-02T15:22:37+08:00",
+ "site_last_sync": "2027-01-02T15:22:37+08:00",
  "interval_minutes": null,
- "total_all": 673,
- "fetched": 673,
+ "total_all": 675,
+ "fetched": 675,
  "truncated": false,
  "import_source": "items-xjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2027-01-02T05:07:05+08:00",
+  "at": "2027-01-02T15:22:37+08:00",
   "added": 8,
   "updated": 0,
-  "items": 673,
+  "items": 675,
   "source": "items-xjtu.json",
   "crawl_new": 8
  },
@@ -26,7 +26,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-30T19:22:13+08:00",
    "name": "西安交大研究生院",
    "new": 0,
@@ -39,8 +39,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "西安交大教务处",
    "new": 2,
    "source_id": "xjtu_jwc",
@@ -52,8 +52,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "西安交大新闻网·主页新闻",
    "new": 2,
    "source_id": "xjtu_news",
@@ -65,7 +65,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-30T15:29:40+08:00",
    "name": "西安交大学生工作部（处）",
    "new": 0,
@@ -78,8 +78,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "西安交大研究生招生",
    "new": 1,
    "source_id": "xjtu_yz",
@@ -91,8 +91,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "西安交大本科招生",
    "new": 3,
    "source_id": "xjtu_zs",
@@ -106,17 +106,51 @@
    "count": 25,
    "new": 0,
    "status": "ok",
-   "last_checked": "2027-01-02T05:09:03+08:00",
-   "first_seen": "2027-01-02T05:09:03+08:00",
+   "last_checked": "2027-01-02T15:29:53+08:00",
+   "first_seen": "2027-01-02T15:29:53+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-xjtu.json 导入：新增 8 条 / 更新 0 条 / 现有 673 条"
+  "由 items-xjtu.json 导入：新增 8 条 / 更新 0 条 / 现有 675 条"
  ],
  "items": [
+  {
+   "i": "https://news.xjtu.edu.cn/info/1219/237838.htm",
+   "t": "西安交大召开2027年元旦国际学生座谈会",
+   "s": "西安交大新闻网·主页新闻",
+   "si": "xjtu_news",
+   "d": "2027-01-01T09:00:00+08:00",
+   "u": "https://news.xjtu.edu.cn/info/1219/237838.htm",
+   "c": "院系资讯",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "1月1日上午，国际教育学院在兴庆校区组织国际学生座谈会，西安交通大学副校长单智伟，国际教育学院院长陈小明、副院长纪婷出席座谈会，与来自法国、摩洛哥、印度尼西亚、越南、巴基斯坦、孟加拉、伊拉克、哈萨克斯坦、吉尔吉斯斯坦、南苏丹、多哥、贝宁、赤道几内亚等13个国家的16名国际学生代表共迎新年、共话成长。 座谈会上，单智伟向来自世界各地的青年朋友致以新年问候，寄语同学们在交大校园里要彼此扶持、彼此理解、彼此照亮，以相聚与合作践行人类命运共同体理念。他介绍，2026年学校迎来建校130周年、西迁70周年，已与近300所世界高水平大学建立合作，首倡发起的“ 丝绸之路大学联盟 ”汇聚45个国家和地区的223所高校，中国—上海合作组织高等教育合作中心秘书处落户西安交大。 “ 丝绸之路大学联盟 ” 夏令营十年来累计吸引1800余名全球青年参与，学校与斯科尔科沃理工学院、撒马尔罕国立大学、牛津大学共建的一批国际联合科研平台也向同学们敞开大门。 单智伟希望同学们不仅收获难忘的留学经历，更练就跨文化能力，夯实学术根基、拓宽全球视野，成长为沟通不同文明、搭建合作桥梁的使者。他向同学们提出三点新年期许：一是深耕专业，练就过硬本领；二是用心感知，走进城…",
+    "og": "西安交大新闻网·主页新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.xjtu.edu.cn/info/1219/237834.htm",
+   "t": "【央视朝闻天下】习近平主席发表的二〇二七年新年贺词引发交大学子热烈反响",
+   "s": "西安交大新闻网·主页新闻",
+   "si": "xjtu_news",
+   "d": "2027-01-01T09:00:00+08:00",
+   "u": "https://news.xjtu.edu.cn/info/1219/237834.htm",
+   "c": "校园动态",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "1月1日，央视新闻频道《朝闻天下》播发《同向同行、共创未来、走好新的长征路！——习近平主席二〇二七年新年贺词引发热烈反响》报道。 其中，西安交通大学机械工程专业学生罗嫣蜜妮在接受采访时表示：“我自己也是从武陵山区走出来的一个少数民族青年，我也希望在我未来的成长道路上，我能够从一个受益者变成一个回馈者，能够将自己的专业所学落在民族地区发展的大地上。” 报道链接： https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=3321863976748617296&t=1798768395638&toc_style_id=feeds_default&share_to=wechat&track_id=29086258-2e3c-448a-8c59-11ed9882af50_1798771688251",
+    "og": "西安交大新闻网·主页新闻",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://news.xjtu.edu.cn/info/1219/237831.htm",
    "t": "积聚奋发向上力量，携手共启美好新程",
@@ -11670,10 +11704,10 @@
    "key": "xjtu_news",
    "name": "西安交大新闻网·主页新闻",
    "source_group": "official",
-   "count": 424,
+   "count": 426,
    "status": "ok",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.xjtu.edu.cn/zyxw.htm",
    "source_id": "xjtu_news",
@@ -11686,7 +11720,7 @@
    "source_group": "official",
    "count": 78,
    "status": "no_recent",
-   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-30T15:29:40+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://xsc.xjtu.edu.cn/",
@@ -11700,8 +11734,8 @@
    "source_group": "official",
    "count": 72,
    "status": "ok",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.xjtu.edu.cn/",
    "source_id": "xjtu_jwc",
@@ -11714,7 +11748,7 @@
    "source_group": "official",
    "count": 58,
    "status": "no_recent",
-   "last_checked": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-30T19:22:13+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.xjtu.edu.cn/",
@@ -11734,8 +11768,8 @@
    "source_group": "official",
    "count": 11,
    "status": "ok",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://yz.xjtu.edu.cn/",
    "source_id": "xjtu_yz",
@@ -11748,8 +11782,8 @@
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2027-01-02T05:07:01+08:00",
-   "last_new": "2027-01-02T05:07:01+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://zs.xjtu.edu.cn/",
    "source_id": "xjtu_zs",
@@ -11766,13 +11800,13 @@
   {
    "id": "official",
    "sources": 6,
-   "count": 648
+   "count": 650
   }
  ],
  "category_totals": [
   {
    "name": "院系资讯",
-   "count": 130
+   "count": 131
   },
   {
    "name": "学业教务",
@@ -11780,7 +11814,7 @@
   },
   {
    "name": "校园动态",
-   "count": 86
+   "count": 87
   },
   {
    "name": "学习成长",
@@ -11822,7 +11856,7 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 426
+   "count": 428
   },
   {
    "intent_group": "activity",

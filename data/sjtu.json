@@ -1,21 +1,21 @@
 {
  "campus": "sjtu",
  "campus_name": "上交知道",
- "scraped_at": "2027-01-02T05:07:00+08:00",
- "site_last_sync": "2027-01-02T05:07:00+08:00",
+ "scraped_at": "2027-01-02T15:22:45+08:00",
+ "site_last_sync": "2027-01-02T15:22:45+08:00",
  "interval_minutes": null,
- "total_all": 637,
- "fetched": 637,
+ "total_all": 639,
+ "fetched": 639,
  "truncated": false,
  "import_source": "items-sjtu.json",
  "append_only": true,
  "last_import": {
-  "at": "2027-01-02T05:07:00+08:00",
-  "added": 9,
+  "at": "2027-01-02T15:22:45+08:00",
+  "added": 11,
   "updated": 0,
-  "items": 637,
+  "items": 639,
   "source": "items-sjtu.json",
-  "crawl_new": 9
+  "crawl_new": 11
  },
  "wechat_accounts": [
   "上海交通大学教务处",
@@ -28,7 +28,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "name": "上海交大学生事务中心",
    "new": 0,
@@ -41,8 +41,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "上海交大国际合作与交流处",
    "new": 1,
    "source_id": "sjtu_global",
@@ -54,8 +54,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "上海交大研究生院",
    "new": 1,
    "source_id": "sjtu_gs",
@@ -67,8 +67,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "上海交大新闻网·交大要闻",
    "new": 2,
    "source_id": "sjtu_jdyw",
@@ -80,7 +80,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-20T01:59:48+08:00",
    "name": "上海交大教务处",
    "new": 0,
@@ -93,7 +93,7 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-29T15:49:16+08:00",
    "name": "上海交通大学通知公告",
    "new": 0,
@@ -106,12 +106,12 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "上海交大新闻网·综合新闻",
-   "new": 0,
+   "new": 2,
    "source_id": "sjtu_zhxw",
-   "status": "no_recent",
+   "status": "ok",
    "url": "https://news.sjtu.edu.cn/zhxw/"
   },
   "sjtu_zsb": {
@@ -119,8 +119,8 @@
    "first_seen": "2026-10-11T22:45:42+08:00",
    "group": "official",
    "kind": "list",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "name": "上海交大本科招生",
    "new": 5,
    "source_id": "sjtu_zsb",
@@ -134,8 +134,8 @@
    "count": 4,
    "new": 0,
    "status": "ok",
-   "last_checked": "2027-01-02T05:09:03+08:00",
-   "first_seen": "2027-01-02T05:09:03+08:00",
+   "last_checked": "2027-01-02T15:29:53+08:00",
+   "first_seen": "2027-01-02T15:29:53+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -147,8 +147,8 @@
    "count": 36,
    "new": 0,
    "status": "ok",
-   "last_checked": "2027-01-02T05:09:03+08:00",
-   "first_seen": "2027-01-02T05:09:03+08:00",
+   "last_checked": "2027-01-02T15:29:53+08:00",
+   "first_seen": "2027-01-02T15:29:53+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
@@ -160,17 +160,51 @@
    "count": 1,
    "new": 0,
    "status": "ok",
-   "last_checked": "2027-01-02T05:09:03+08:00",
-   "first_seen": "2027-01-02T05:09:03+08:00",
+   "last_checked": "2027-01-02T15:29:53+08:00",
+   "first_seen": "2027-01-02T15:29:53+08:00",
    "url": "https://mp.weixin.qq.com/",
    "source_id": "",
    "kind": "wechat-links"
   }
  },
  "fetch_warnings": [
-  "由 items-sjtu.json 导入：新增 9 条 / 更新 0 条 / 现有 637 条"
+  "由 items-sjtu.json 导入：新增 11 条 / 更新 0 条 / 现有 639 条"
  ],
  "items": [
+  {
+   "i": "https://news.sjtu.edu.cn/zhxw/20270102/229011.html",
+   "t": "自动化与感知学院举办学习宣传贯彻党的二十届五中全会精神专题培训会",
+   "s": "上海交大新闻网·综合新闻",
+   "si": "sjtu_zhxw",
+   "d": "2026-12-31T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/zhxw/20270102/229011.html",
+   "c": "学习成长",
+   "g": "activity",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "12月23日，自动化与感知学院举办学习宣传贯彻党的二十届五中全会精神专题培训会。本次培训会邀请了校纪委副书记、机关党委委员、机关党委副书记丁剑作专题辅导。学院领导班子成员、全院教职工参加学习。会议由学院院长杨博主持。 丁剑围绕深刻把握全会精神、深刻把握形势任务、坚决落实工作要求三个方面作专题报告。他系统梳理阐释党的二十届五中全会精神，帮助参会教师准确把握全会核心要义；结合高校全面从严治党形势任务，用身边典型案例开展警示教育，点明教学、科研领域潜在风险，引导大家时刻自重自省；最后明确工作落实要求，号召全体教职工持续夯实思想根基，严守师德师风准则，筑牢科研廉政防线。参会人员集体观看专题警示教育片《正风肃纪反腐就在身边》。 杨博在总结讲话中对全院工作提出要求。他强调，要持续深化理论学习，把全会精神学习作为重要政治任务，推动学习入脑入心；要坚持学用深度融合，立足控制、仪器学科优势，把学习成效融入人才培养、科研攻关、师资建设，主动对接国家重大战略需求；要层层压实责任，党员干部带头严守纪律规矩，带动全院上下凝心聚力，共同推动学院事业高质量发展。 培训会进一步强化全院教职工思想引领与纪律自觉。学院将以此次专题学习为契机，持续压实全面从严治…",
+    "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
+   }
+  },
+  {
+   "i": "https://news.sjtu.edu.cn/zhxw/20270102/229010.html",
+   "t": "自动化与感知学院联合校研究生院举办党建联建交流座谈会",
+   "s": "上海交大新闻网·综合新闻",
+   "si": "sjtu_zhxw",
+   "d": "2026-12-31T09:00:00+08:00",
+   "u": "https://news.sjtu.edu.cn/zhxw/20270102/229010.html",
+   "c": "学业教务",
+   "g": "information",
+   "en": "",
+   "ens": "",
+   "dt": {
+    "tx": "12月22日，上海交通大学自动化与感知学院联合校研究生院举办党建联建交流座谈会。 校研究生院党支部书记、副院长张文明，研究生院副院长张国栋，国家卓越工程师学院执行院长归琳、副院长郑震，校学位办常务副主任杨大伟，研究生院国际化办主任赵凤，学科办主任王国锋，党支部副书记、院办主任朱彦彦，自动化与感知学院院长杨博，党委副书记周全、杲光伟，副院长李元龙、殷翔，以及双方教学与管理团队党员代表共60余人参会。会议由周全主持。 杨博代表学院对研究生院一行的到来表示热烈欢迎，介绍了学院的基本情况，对研究生院长期以来给予的指导与支持表示衷心感谢。张文明充分肯定了自动化与感知学院的办学特色与育人成效，希望双方以此次党建联建为契机，进一步深化沟通交流、凝聚育人合力，共同推动研究生教育高质量发展。 李元龙介绍了学院学科布局、科研平台及人才培养情况。他表示，学院依托两个一级学科，持续推进学科交叉融合与产教协同，以导学共同体建设为核心，统筹科研训练、学位质量保障、导师队伍和就业引导。下一步将紧扣“十五五”规划部署，持续提升学科建设和研究生培养质量。 张国栋从学科布局、招生规模、导师队伍、国际合作等方面介绍学校研究生教育整体情况，重点阐释拔尖创新人才培育…",
+    "og": "上海交大新闻网·综合新闻",
+    "sg": "official"
+   }
+  },
   {
    "i": "https://news.sjtu.edu.cn/zhxw/20261231/228987.html",
    "t": "2026年度“与交同筹”校院基金工作交流培训举行",
@@ -11090,15 +11124,15 @@
    "key": "sjtu_zhxw",
    "name": "上海交大新闻网·综合新闻",
    "source_group": "official",
-   "count": 267,
-   "status": "no_recent",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2026-12-31T19:41:04+08:00",
+   "count": 269,
+   "status": "ok",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/zhxw/",
    "source_id": "sjtu_zhxw",
    "kind": "list",
-   "new": 0
+   "new": 2
   },
   {
    "key": "sjtu_jdyw",
@@ -11106,8 +11140,8 @@
    "source_group": "official",
    "count": 218,
    "status": "ok",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://news.sjtu.edu.cn/jdyw/",
    "source_id": "sjtu_jdyw",
@@ -11120,7 +11154,7 @@
    "source_group": "official",
    "count": 45,
    "status": "no_recent",
-   "last_checked": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-20T01:59:48+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://jwc.sjtu.edu.cn/",
@@ -11140,7 +11174,7 @@
    "source_group": "official",
    "count": 29,
    "status": "no_recent",
-   "last_checked": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-12-29T15:49:16+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://www.sjtu.edu.cn/tg/",
@@ -11154,7 +11188,7 @@
    "source_group": "official",
    "count": 12,
    "status": "no_recent",
-   "last_checked": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
    "last_new": "2026-11-24T18:33:49+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://affairs.sjtu.edu.cn/",
@@ -11168,8 +11202,8 @@
    "source_group": "official",
    "count": 10,
    "status": "ok",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://global.sjtu.edu.cn/announcement",
    "source_id": "sjtu_global",
@@ -11182,8 +11216,8 @@
    "source_group": "official",
    "count": 10,
    "status": "ok",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://admissions.sjtu.edu.cn/",
    "source_id": "sjtu_zsb",
@@ -11196,8 +11230,8 @@
    "source_group": "official",
    "count": 5,
    "status": "ok",
-   "last_checked": "2027-01-02T05:06:45+08:00",
-   "last_new": "2027-01-02T05:06:45+08:00",
+   "last_checked": "2027-01-02T15:22:30+08:00",
+   "last_new": "2027-01-02T15:22:30+08:00",
    "first_seen": "2026-10-11T22:45:42+08:00",
    "url": "https://gs.sjtu.edu.cn/announcement/work",
    "source_id": "sjtu_gs",
@@ -11226,7 +11260,7 @@
   {
    "id": "official",
    "sources": 8,
-   "count": 596
+   "count": 598
   }
  ],
  "category_totals": [
@@ -11240,7 +11274,7 @@
   },
   {
    "name": "学业教务",
-   "count": 84
+   "count": 85
   },
   {
    "name": "学术科研",
@@ -11252,7 +11286,7 @@
   },
   {
    "name": "学习成长",
-   "count": 47
+   "count": 48
   },
   {
    "name": "文体活动",
@@ -11282,11 +11316,11 @@
  "intent_totals": [
   {
    "intent_group": "information",
-   "count": 412
+   "count": 413
   },
   {
    "intent_group": "activity",
-   "count": 225
+   "count": 226
   }
  ]
 }
